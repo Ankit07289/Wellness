@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayurveda: A Life of Balance — Maya Tiwari</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sf:#E8A630;--tu:#C8721A;--ea:#7A4F2E;--cl:#B87040;--sg:#5A8B5E;--cr:#FAF7F0;--pa:#F2E8D5;--ww:#FDFAF4;--ik:#1E1008;--mu:#6B5040;--bd:rgba(120,80,40,.13);--sh:rgba(44,20,8,.07)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:var(--cr);color:var(--ik);min-height:100vh;font-size:15px;line-height:1.7}
+#splash{min-height:100vh;background:linear-gradient(160deg,#0a0401,#1e0b04 40%,#3a1a0a 80%,#1e0b04);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem 1.5rem;position:relative;overflow:hidden}
+.orb{position:absolute;border-radius:50%;pointer-events:none}
+.orb.a{width:400px;height:400px;background:radial-gradient(circle,rgba(232,166,48,.07),transparent 65%);top:-100px;right:-100px}
+.orb.b{width:320px;height:320px;background:radial-gradient(circle,rgba(90,139,94,.05),transparent 65%);bottom:-80px;left:-80px}
+.si{max-width:600px;width:100%;position:relative;z-index:1}
+.sh{text-align:center;margin-bottom:2.5rem}
+.sl{font-size:3.5rem;display:block;animation:fl 4s ease-in-out infinite;margin-bottom:.8rem}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.st{font-family:'Cormorant Garamond',serif;font-size:3.6rem;font-weight:300;color:var(--sf);letter-spacing:.02em;line-height:.9;margin-bottom:.4rem}
+.sb{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(250,247,240,.32);margin-bottom:1.6rem}
+.sq{font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:rgba(250,247,240,.5);font-style:italic;line-height:1.8;max-width:430px;margin:0 auto}
+#qc{background:rgba(250,247,240,.03);backdrop-filter:blur(20px);border:1px solid rgba(232,166,48,.15);border-radius:22px;padding:2rem}
+.qit{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--sf);margin-bottom:.8rem;font-weight:300}
+.qib{font-size:.9rem;color:rgba(250,247,240,.65);line-height:1.85;margin-bottom:1rem}
+.qib strong{color:rgba(250,247,240,.9);font-weight:500}
+.qtip{background:rgba(232,166,48,.07);border:1px solid rgba(232,166,48,.15);border-radius:12px;padding:.85rem 1rem;margin:1rem 0 1.5rem;font-size:.85rem;color:rgba(250,247,240,.6);line-height:1.75}
+.qtip strong{color:var(--sf)}
+.qcols{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-bottom:1.5rem}
+.qcol{background:rgba(250,247,240,.04);border:1px solid rgba(250,247,240,.08);border-radius:9px;padding:.5rem .75rem;font-size:.78rem;color:rgba(250,247,240,.55);display:flex;align-items:center;gap:.5rem}
+#qr{display:none}
+.qpr{display:flex;justify-content:space-between;align-items:center;margin-bottom:.6rem}
+.qpl{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,247,240,.38)}
+.qpd{display:flex;gap:.3rem;margin-bottom:.5rem}
+.qpd span{width:7px;height:7px;border-radius:50%;background:rgba(250,247,240,.12);transition:all .3s;flex-shrink:0}
+.qpd span.dn{background:var(--sf)}
+.qpd span.ac{background:rgba(232,166,48,.45);transform:scale(1.2)}
+.qpb{height:2px;background:rgba(250,247,240,.08);border-radius:2px;overflow:hidden;margin-bottom:1.4rem}
+.qpf{height:100%;background:linear-gradient(90deg,var(--tu),var(--sf));border-radius:2px;transition:width .5s ease}
+.qcl{font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sf);opacity:.7;margin-bottom:.35rem}
+.qq{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:rgba(250,247,240,.94);line-height:1.45;margin-bottom:.35rem}
+.qctx{font-size:.8rem;color:rgba(250,247,240,.4);font-style:italic;margin-bottom:1.3rem;line-height:1.65;padding:.6rem .85rem;background:rgba(250,247,240,.03);border-radius:8px;border-left:2px solid rgba(232,166,48,.25)}
+.qos{display:flex;flex-direction:column;gap:.55rem}
+.qo{background:rgba(250,247,240,.03);border:1px solid rgba(250,247,240,.09);border-radius:13px;padding:.95rem 1.1rem;cursor:pointer;transition:all .2s;text-align:left;display:flex;gap:.9rem;align-items:flex-start}
+.qo:hover{background:rgba(232,166,48,.06);border-color:rgba(232,166,48,.22)}
+.qo.sel{background:rgba(232,166,48,.12);border-color:rgba(232,166,48,.45)}
+.qol{min-width:36px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:.3rem;margin-top:.08rem}
+.qbg{padding:.18rem .48rem;border-radius:5px;font-size:.62rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+.vb{background:rgba(78,127,160,.22);color:#8ec0dc}.pb{background:rgba(192,120,24,.22);color:#e8a84c}.kb{background:rgba(74,128,80,.22);color:#7dc482}
+.qck{width:16px;height:16px;border-radius:50%;border:1.5px solid rgba(250,247,240,.18);transition:all .2s;flex-shrink:0;position:relative}
+.qo.sel .qck{background:var(--sf);border-color:var(--sf)}
+.qo.sel .qck::after{content:'✓';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:.58rem;color:white;font-weight:700}
+.qsh{font-size:.88rem;color:rgba(250,247,240,.78);line-height:1.55}
+.qdt{font-size:.79rem;color:rgba(250,247,240,.42);margin-top:.3rem;font-style:italic;line-height:1.5}
+.qnv{display:flex;justify-content:space-between;align-items:center;margin-top:1.2rem;gap:.8rem}
+#qres{display:none}
+.rring{width:100px;height:100px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto .85rem;font-size:3rem;animation:pr 2.5s ease-in-out infinite;background:radial-gradient(circle,rgba(232,166,48,.15),rgba(232,166,48,.04));border:2px solid rgba(232,166,48,.3)}
+@keyframes pr{0%,100%{box-shadow:0 0 0 0 rgba(232,166,48,.22)}50%{box-shadow:0 0 0 16px rgba(232,166,48,0)}}
+.rnm{font-family:'Cormorant Garamond',serif;font-size:3.2rem;font-weight:300;color:var(--sf);line-height:.95;margin-bottom:.25rem;text-align:center}
+.rtp{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(250,247,240,.35);margin-bottom:.8rem;text-align:center}
+.rsm{font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:rgba(250,247,240,.62);font-style:italic;line-height:1.75;margin-bottom:1.5rem;text-align:center}
+.rstit{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,247,240,.38);margin-bottom:.75rem}
+.rsrow{display:flex;align-items:center;gap:.75rem;margin-bottom:.65rem}
+.rslbl{font-size:.78rem;color:rgba(250,247,240,.55);width:52px;text-align:right}
+.rstrk{flex:1;height:8px;background:rgba(255,255,255,.06);border-radius:4px;overflow:hidden}
+.rsfl{height:100%;border-radius:4px;transition:width 1s ease .3s}
+.vf{background:linear-gradient(90deg,#4E7FA0,#8ec0dc)}.pf{background:linear-gradient(90deg,#C07818,#e8a84c)}.kf{background:linear-gradient(90deg,#4A8050,#7dc482)}
+.rspct{font-size:.75rem;color:rgba(250,247,240,.4);width:32px;font-weight:500}
+.rnt{font-size:.78rem;color:rgba(250,247,240,.35);font-style:italic;line-height:1.65;border-top:1px solid rgba(250,247,240,.07);padding-top:.9rem;margin:.8rem 0 1.5rem}
+.rnt strong{color:rgba(250,247,240,.55);font-weight:500}
+.rchps{display:flex;flex-wrap:wrap;gap:.35rem;margin:.5rem 0 1rem}
+.bgo{background:linear-gradient(135deg,#C07818,#7A4F2E);color:#FDFAF4;border:none;border-radius:25px;padding:.78rem 2rem;font-family:'Nunito',sans-serif;font-size:.83rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:all .25s;font-weight:600}
+.bgo:hover{opacity:.9;transform:translateY(-1px);box-shadow:0 8px 24px rgba(120,60,20,.3)}
+.bgh{background:transparent;color:rgba(250,247,240,.5);border:1px solid rgba(250,247,240,.15);border-radius:25px;padding:.6rem 1.4rem;font-family:'Nunito',sans-serif;font-size:.8rem;cursor:pointer;transition:all .2s}
+.bgh:hover{border-color:rgba(250,247,240,.32);color:rgba(250,247,240,.8)}
+.bou{background:transparent;color:var(--ea);border:1.5px solid rgba(120,80,40,.28);border-radius:25px;padding:.58rem 1.5rem;font-family:'Nunito',sans-serif;font-size:.8rem;cursor:pointer;transition:all .2s;font-weight:500}
+.bou:hover{border-color:var(--tu);color:var(--tu)}
+#app{display:none}
+.topbar{background:var(--ik);padding:.75rem 1.15rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:200;box-shadow:0 2px 16px rgba(0,0,0,.3)}
+.tbl{font-family:'Cormorant Garamond',serif;font-size:1.22rem;color:var(--sf);display:flex;align-items:center;gap:.4rem}
+.tbp{display:flex;align-items:center;gap:.4rem;background:rgba(232,166,48,.1);border:1px solid rgba(232,166,48,.25);border-radius:20px;padding:.3rem .9rem;cursor:pointer;transition:all .2s}
+.tbp:hover{background:rgba(232,166,48,.18)}
+.tbn{font-size:.75rem;color:var(--sf);letter-spacing:.06em;font-weight:500}
+.navtabs{background:var(--pa);border-bottom:1px solid var(--bd);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 .4rem}
+.navtabs::-webkit-scrollbar{display:none}
+.nt{padding:.85rem .95rem;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);cursor:pointer;border-bottom:2.5px solid transparent;white-space:nowrap;transition:all .2s;font-weight:500;flex-shrink:0}
+.nt.active{color:var(--tu);border-bottom-color:var(--tu)}
+.pg{display:none;padding:1.5rem 1.3rem;max-width:800px;margin:0 auto;padding-bottom:5rem}
+.pg.active{display:block}
+.pge{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cl);margin-bottom:.35rem;display:flex;align-items:center;gap:.5rem}
+.pge::before{content:'';width:20px;height:1.5px;background:var(--cl)}
+.pgt{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:300;color:var(--ea);line-height:1;margin-bottom:.3rem}
+.pgs{font-size:.88rem;color:var(--mu);margin-bottom:2rem;font-style:italic;line-height:1.65}
+.card{background:white;border-radius:16px;padding:1.5rem;margin-bottom:1.1rem;box-shadow:0 2px 14px var(--sh);border:1px solid var(--bd)}
+.ch{font-family:'Cormorant Garamond',serif;font-size:1.28rem;color:var(--ea);margin-bottom:.75rem;display:flex;align-items:flex-start;gap:.55rem;line-height:1.35}
+.card p{font-size:.9rem;color:var(--mu);line-height:1.82}
+.card p+p{margin-top:.65rem}
+.card p strong{color:var(--ea);font-weight:600}
+.card p em{color:var(--cl)}
+.card ul{padding-left:1.2rem;margin:.5rem 0}
+.card li{font-size:.88rem;color:var(--mu);line-height:1.7;margin-bottom:.3rem}
+.card li strong{color:var(--ea);font-weight:600}
+.co{border-radius:14px;padding:1.1rem 1.2rem;margin-bottom:1.1rem;display:flex;gap:.9rem;align-items:flex-start}
+.co.gd{background:linear-gradient(135deg,rgba(232,166,48,.09),rgba(200,114,26,.05));border:1px solid rgba(232,166,48,.22)}
+.co.gn{background:linear-gradient(135deg,rgba(90,139,94,.09),rgba(45,90,56,.05));border:1px solid rgba(90,139,94,.22)}
+.co.wm{background:rgba(184,112,64,.07);border:1px solid rgba(184,112,64,.2)}
+.co.bl{background:rgba(78,127,160,.07);border:1px solid rgba(78,127,160,.2)}
+.coi{font-size:1.25rem;flex-shrink:0;margin-top:.08rem}
+.cot{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ea);font-weight:600;margin-bottom:.3rem}
+.cob{font-size:.88rem;color:var(--ea);line-height:1.8}
+.cob strong{color:var(--ik);font-weight:600}
+.sh2{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ea);margin:1.8rem 0 .9rem;display:flex;align-items:center;gap:.6rem;padding-bottom:.5rem;border-bottom:1px solid var(--bd)}
+.dh{border-radius:20px;padding:1.8rem 1.7rem;color:white;margin-bottom:1.4rem;position:relative;overflow:hidden}
+.dh::after{content:attr(data-s);position:absolute;right:-8px;top:50%;transform:translateY(-50%);font-family:'Cormorant Garamond',serif;font-size:9rem;opacity:.07;line-height:1;pointer-events:none;font-weight:300}
+.dhe{font-size:.63rem;letter-spacing:.2em;text-transform:uppercase;opacity:.55;margin-bottom:.3rem}
+.dhn{font-family:'Cormorant Garamond',serif;font-size:3.2rem;font-weight:300;line-height:.9;margin-bottom:.6rem}
+.dhel{font-size:.78rem;opacity:.7;margin-bottom:.55rem}
+.dhtg{font-family:'Cormorant Garamond',serif;font-size:1.05rem;opacity:.78;font-style:italic;line-height:1.55;margin-bottom:1.2rem}
+.dhsc{display:flex;gap:.65rem;flex-wrap:wrap}
+.dhsc div{background:rgba(255,255,255,.11);border-radius:9px;padding:.38rem .9rem;font-size:.75rem;text-align:center;line-height:1.4}
+.dhsc div strong{display:block;font-size:1.15rem;font-weight:400;font-family:'Cormorant Garamond',serif}
+.trgd{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:1.2rem}
+.tr{background:var(--pa);border-radius:13px;padding:1rem 1.05rem;border-left:3px solid var(--sf)}
+.trl{font-size:.61rem;letter-spacing:.13em;text-transform:uppercase;color:var(--mu);margin-bottom:.35rem;font-weight:600}
+.trv{font-size:.88rem;color:var(--ik);line-height:1.65}
+.trv strong{color:var(--ea);font-weight:600}
+.igrd{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:1.1rem}
+.ic{background:var(--pa);border-radius:12px;padding:.9rem 1rem}
+.icl{font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;color:var(--mu);margin-bottom:.28rem;font-weight:600}
+.icv{font-size:.87rem;color:var(--ik);line-height:1.65}
+.fsh{font-family:'Cormorant Garamond',serif;font-size:1.12rem;color:var(--ea);margin:1.5rem 0 .6rem;display:flex;align-items:center;gap:.5rem;padding-bottom:.4rem;border-bottom:1px solid var(--bd)}
+.fleg{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem;padding:.75rem 1rem;background:var(--pa);border-radius:11px;font-size:.78rem}
+.fleg span{display:flex;align-items:center;gap:.4rem;color:var(--mu)}
+.fdot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.fg{margin-bottom:.9rem}
+.fgl{font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.35rem}
+.fgm{color:#1b7a20}.fgn{color:#b85800}.fgr{color:#a01838}
+.ftags{display:flex;flex-wrap:wrap;gap:.3rem}
+.ft{padding:.22rem .68rem;border-radius:20px;font-size:.78rem}
+.ft.m{background:#e8f5e9;color:#1b5e20;border:1px solid #a5d6a7}
+.ft.n{background:#fff3e0;color:#c25000;border:1px solid #ffcc80}
+.ft.r{background:#fce4ec;color:#9a0030;border:1px solid #f48fb1}
+.fnote{font-size:.8rem;color:var(--mu);font-style:italic;margin:.5rem 0 1rem;padding:.6rem .9rem;background:var(--pa);border-radius:8px;line-height:1.6}
+.tl{position:relative;padding-left:2.5rem;margin:1rem 0 1.3rem}
+.tl::before{content:'';position:absolute;left:.9rem;top:8px;bottom:8px;width:1.5px;background:linear-gradient(to bottom,var(--sf),var(--sg))}
+.tli{position:relative;margin-bottom:1rem;background:white;border-radius:13px;padding:1rem 1.1rem;box-shadow:0 1px 8px var(--sh);border:1px solid var(--bd)}
+.tli::before{content:'';position:absolute;left:-1.95rem;top:1.1rem;width:10px;height:10px;border-radius:50%;background:var(--sf);border:2px solid var(--cr)}
+.tli.pk{border-left:2.5px solid #c0390a}
+.tli.pk::before{background:#c0390a}
+.tlt{font-size:.67rem;color:var(--cl);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.2rem}
+.tli.pk .tlt{color:#c0390a}
+.tln{font-size:.93rem;color:var(--ik);font-weight:600;margin-bottom:.3rem}
+.tld{font-size:.86rem;color:var(--mu);line-height:1.7}
+.pktag{display:inline-block;background:rgba(192,57,10,.1);color:#c0390a;border:1px solid rgba(192,57,10,.25);border-radius:6px;font-size:.62rem;letter-spacing:.07em;text-transform:uppercase;padding:.12rem .52rem;margin-bottom:.35rem;font-weight:600}
+.stabs{display:flex;gap:.5rem;margin-bottom:1.1rem;flex-wrap:wrap}
+.stab{padding:.42rem 1.05rem;border-radius:20px;font-size:.77rem;cursor:pointer;border:1px solid var(--bd);color:var(--mu);transition:all .2s;font-weight:500}
+.stab.active{background:var(--tu);color:white;border-color:var(--tu)}
+.mc{background:white;border-radius:13px;margin-bottom:.7rem;overflow:hidden;box-shadow:0 1px 8px var(--sh);border:1px solid var(--bd)}
+.mh{padding:.75rem 1.1rem;border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:.65rem;background:var(--pa)}
+.mt{background:rgba(184,112,64,.12);border-radius:7px;padding:.22rem .65rem;font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ea);font-weight:600}
+.mb{padding:.95rem 1.1rem}
+.mti{font-size:.92rem;color:var(--ik);font-weight:600;margin-bottom:.38rem}
+.mit{font-size:.86rem;color:var(--mu);line-height:1.75}
+.mn{font-size:.81rem;color:var(--cl);font-style:italic;margin-top:.45rem;line-height:1.55}
+.ac{background:white;border-radius:15px;margin-bottom:.7rem;border:1px solid var(--bd);overflow:hidden;box-shadow:0 1px 8px var(--sh)}
+.ach{padding:1.15rem 1.25rem;cursor:pointer;display:flex;align-items:center;gap:.85rem;transition:background .15s;user-select:none}
+.ach:hover{background:var(--pa)}
+.aci{font-size:1.4rem;flex-shrink:0}
+.act{flex:1;font-family:'Cormorant Garamond',serif;font-size:1.12rem;color:var(--ea);line-height:1.3}
+.acs{font-size:.76rem;color:var(--mu);margin-top:.1rem;line-height:1.4}
+.aca{color:var(--cl);font-size:1.1rem;transition:transform .25s;flex-shrink:0}
+.aca.open{transform:rotate(90deg)}
+.acb{display:none;padding:0 1.25rem 1.25rem;border-top:1px solid var(--bd)}
+.acb.open{display:block}
+.acb p{font-size:.88rem;color:var(--mu);line-height:1.82;margin-bottom:.6rem}
+.acb p strong{color:var(--ea);font-weight:600}
+.acb h4{font-family:'Cormorant Garamond',serif;font-size:1.02rem;color:var(--ea);margin:1rem 0 .35rem}
+.acb ul{padding-left:1.3rem;margin:.35rem 0 .6rem}
+.acb li{font-size:.88rem;color:var(--mu);line-height:1.72;margin-bottom:.32rem}
+.acb li strong{color:var(--ea);font-weight:600}
+.ck{display:flex;align-items:flex-start;gap:.85rem;padding:.78rem 0;border-bottom:1px solid var(--bd);cursor:pointer}
+.ck:last-child{border-bottom:none}
+.ckb{width:21px;height:21px;border-radius:6px;border:1.5px solid rgba(120,80,40,.22);flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:all .22s;margin-top:2px;position:relative}
+.ck.dn .ckb{background:var(--sg);border-color:var(--sg)}
+.ck.dn .ckb::after{content:'✓';color:white;font-size:.65rem;font-weight:700}
+.ck.dn .ckm{text-decoration:line-through;opacity:.45}
+.ckm{font-size:.9rem;color:var(--ik);line-height:1.5;margin-bottom:.08rem;font-weight:500}
+.ckd{font-size:.8rem;color:var(--mu);line-height:1.5}
+.scw{text-align:center;padding:1.1rem 0 .6rem}
+.sr{width:90px;height:90px;border-radius:50%;background:conic-gradient(var(--sg) var(--p,0%),var(--pa) 0%);display:flex;align-items:center;justify-content:center;margin:0 auto .5rem;position:relative}
+.sr::after{content:'';position:absolute;inset:13px;background:var(--cr);border-radius:50%}
+.srn{position:relative;z-index:1;font-family:'Cormorant Garamond',serif;font-size:1.55rem;color:var(--ea);font-weight:300}
+.srl{font-size:.73rem;color:var(--mu);letter-spacing:.07em}
+.hbanner{border-radius:18px;padding:1.6rem 1.7rem;color:white;margin-bottom:1.3rem;position:relative;overflow:hidden}
+.hbtag{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;opacity:.55;margin-bottom:.35rem}
+.hbn{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;line-height:1;margin-bottom:.35rem}
+.hbd{font-size:.86rem;opacity:.75;line-height:1.7;margin-bottom:1rem}
+.hbch{display:flex;gap:.5rem;flex-wrap:wrap}
+.hbch span{background:rgba(255,255,255,.12);border-radius:20px;padding:.28rem .8rem;font-size:.73rem;opacity:.88}
+.qgd{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:1.2rem}
+.qcd{background:white;border-radius:14px;padding:1.1rem;cursor:pointer;border:1px solid var(--bd);transition:all .2s;box-shadow:0 1px 8px var(--sh)}
+.qcd:hover{transform:translateY(-2px);box-shadow:0 6px 20px var(--sh);border-color:var(--cl)}
+.qci{font-size:1.6rem;margin-bottom:.45rem;display:block}
+.qctt{font-size:.87rem;color:var(--ea);font-weight:600;margin-bottom:.2rem;line-height:1.3}
+.qcds{font-size:.77rem;color:var(--mu);line-height:1.5}
+.cps{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.1rem}
+.cp{background:var(--pa);border:1px solid var(--bd);border-radius:20px;padding:.35rem .9rem;font-size:.78rem;color:var(--ea);cursor:pointer;transition:all .2s;font-weight:500}
+.cp:hover{background:white;border-color:var(--cl)}
+.csh{background:white;border-radius:16px;border:1px solid var(--bd);overflow:hidden;margin-bottom:1rem;box-shadow:0 2px 14px var(--sh)}
+.cms{height:360px;overflow-y:auto;padding:1.1rem;display:flex;flex-direction:column;gap:.75rem;scroll-behavior:smooth}
+.msg{display:flex;gap:.7rem;align-items:flex-start}
+.msg-av{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1rem}
+.msg.u{flex-direction:row-reverse}
+.msg.u .msg-av{background:var(--pa)}
+.msg.a .msg-av{background:linear-gradient(135deg,#C07818,#7A4F2E)}
+.mb2{padding:.75rem 1rem;border-radius:12px;font-size:.86rem;line-height:1.72;max-width:85%}
+.msg.u .mb2{background:var(--ik);color:rgba(250,247,240,.88);border-radius:12px 12px 0 12px}
+.msg.a .mb2{background:var(--pa);color:var(--ik);border-radius:12px 12px 12px 0}
+.cbar{display:flex;gap:.5rem;padding:.85rem;border-top:1px solid var(--bd);background:var(--ww)}
+.cin{flex:1;background:var(--pa);border:1px solid var(--bd);border-radius:22px;padding:.6rem 1.1rem;font-family:'Nunito',sans-serif;font-size:.88rem;color:var(--ik);outline:none}
+.cin:focus{border-color:var(--cl);background:white}
+.csnd{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--tu),var(--ea));color:white;border:none;cursor:pointer;font-size:.95rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s}
+.csnd:hover{opacity:.88;transform:scale(1.06)}
+.tyb{display:flex;gap:4px;align-items:center;padding:.4rem .2rem}
+.tyb span{width:6px;height:6px;background:var(--cl);border-radius:50%;animation:bc .8s ease-in-out infinite}
+.tyb span:nth-child(2){animation-delay:.15s}.tyb span:nth-child(3){animation-delay:.3s}
+@keyframes bc{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-6px)}}
+.tl2{display:flex;gap:.35rem;flex-wrap:wrap;margin:.5rem 0}
+.tg{padding:.28rem .75rem;border-radius:20px;font-size:.78rem}
+.tg.w{background:#fef3cd;color:#7a4f00;border:1px solid #f0d070}
+.tg.g{background:#e8f5e9;color:#1b5e20;border:1px solid #a5d6a7}
+.tg.n{background:var(--pa);color:var(--ea);border:1px solid var(--bd)}
+.stages-table{width:100%;border-collapse:collapse;margin:.8rem 0;font-size:.85rem}
+.stages-table th{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ea);padding:.5rem .6rem;border-bottom:2px solid var(--bd);text-align:left;font-weight:600;background:var(--pa)}
+.stages-table td{color:var(--mu);padding:.6rem .6rem;border-bottom:1px solid var(--bd);line-height:1.55}
+.stages-table tr:last-child td{border-bottom:none}
+.stages-table td strong{color:var(--ea);font-weight:600}
+@media(max-width:380px){.trgd,.igrd,.qgd{grid-template-columns:1fr}.st{font-size:2.8rem}}
+
+/* ============================================================
+   DARK / LIGHT MODE
+   ============================================================ */
+:root {
+  --bg: var(--cr);
+  --surface: #ffffff;
+  --surface2: var(--pa);
+  --text: var(--ik);
+  --text2: var(--mu);
+  --border-c: var(--bd);
+}
+body.dark {
+  --bg: #0f0b08;
+  --surface: #1a1208;
+  --surface2: #251a0e;
+  --text: #f0e8d8;
+  --text2: #a89070;
+  --border-c: rgba(180,130,60,.13);
+}
+body { background: var(--bg); color: var(--text); }
+body.dark .card { background: var(--surface); border-color: var(--border-c); }
+body.dark .trgd .tr { background: var(--surface2); }
+body.dark .igrd .ic { background: var(--surface2); }
+body.dark .co.gd { background: rgba(232,166,48,.06); border-color: rgba(232,166,48,.18); }
+body.dark .co.gn { background: rgba(90,139,94,.06); border-color: rgba(90,139,94,.18); }
+body.dark .co.wm { background: rgba(184,112,64,.06); border-color: rgba(184,112,64,.18); }
+body.dark .co.bl { background: rgba(78,127,160,.06); border-color: rgba(78,127,160,.18); }
+body.dark .co .cob { color: #c8a878; }
+body.dark .co .cot { color: #e0c090; }
+body.dark .navtabs { background: #1a1208; border-bottom-color: var(--border-c); }
+body.dark .nt { color: #a89070; }
+body.dark .nt.active { color: var(--sf); border-bottom-color: var(--sf); }
+body.dark .pg { color: var(--text); }
+body.dark .pgt { color: #e8c878; }
+body.dark .pgs { color: var(--text2); }
+body.dark .pge { color: var(--cl); }
+body.dark .ch { color: #e8c878; }
+body.dark .card p, body.dark .card li { color: var(--text2); }
+body.dark .card p strong, body.dark .card li strong { color: #e8c878; }
+body.dark .sh2 { color: #e8c878; border-bottom-color: var(--border-c); }
+body.dark .fsh { color: #e8c878; border-bottom-color: var(--border-c); }
+body.dark .fleg { background: var(--surface2); color: var(--text2); }
+body.dark .fnote { background: var(--surface2); color: var(--text2); }
+body.dark .ft.m { background: #0d2e10; color: #6dbd70; border-color: #2a6e2d; }
+body.dark .ft.n { background: #2e1a00; color: #e09040; border-color: #6e4010; }
+body.dark .ft.r { background: #2e0010; color: #e06080; border-color: #6e2040; }
+body.dark .tli { background: var(--surface); border-color: var(--border-c); }
+body.dark .tln { color: var(--text); }
+body.dark .tld { color: var(--text2); }
+body.dark .tlt { color: var(--cl); }
+body.dark .mc { background: var(--surface); border-color: var(--border-c); }
+body.dark .mh { background: var(--surface2); border-bottom-color: var(--border-c); }
+body.dark .mti { color: var(--text); }
+body.dark .mit { color: var(--text2); }
+body.dark .ac { background: var(--surface); border-color: var(--border-c); }
+body.dark .ach:hover { background: var(--surface2); }
+body.dark .act { color: #e8c878; }
+body.dark .acs { color: var(--text2); }
+body.dark .aca { color: var(--cl); }
+body.dark .acb { border-top-color: var(--border-c); }
+body.dark .acb p { color: var(--text2); }
+body.dark .acb p strong { color: #e8c878; }
+body.dark .acb h4 { color: #e8c878; }
+body.dark .acb li { color: var(--text2); }
+body.dark .acb li strong { color: #e8c878; }
+body.dark .stab { background: transparent; border-color: var(--border-c); color: var(--text2); }
+body.dark .stab.active { background: var(--tu); color: white; border-color: var(--tu); }
+body.dark .qcd { background: var(--surface); border-color: var(--border-c); }
+body.dark .qcd:hover { border-color: var(--cl); }
+body.dark .qctt { color: #e8c878; }
+body.dark .qcds { color: var(--text2); }
+body.dark .hbanner { /* gradient stays */ }
+body.dark .csh { background: var(--surface); border-color: var(--border-c); }
+body.dark .cms { /* keep */ }
+body.dark .msg.a .mb2 { background: var(--surface2); color: var(--text); }
+body.dark .cbar { background: var(--surface); border-top-color: var(--border-c); }
+body.dark .cin { background: var(--surface2); border-color: var(--border-c); color: var(--text); }
+body.dark .cin:focus { border-color: var(--cl); background: var(--surface); }
+body.dark .cp { background: var(--surface2); border-color: var(--border-c); color: #e8c878; }
+body.dark .cp:hover { background: var(--surface); border-color: var(--cl); }
+body.dark .ck { border-bottom-color: var(--border-c); }
+body.dark .ckm { color: var(--text); }
+body.dark .ckd { color: var(--text2); }
+body.dark .ckb { border-color: rgba(180,130,60,.3); }
+body.dark .sr::after { background: var(--bg); }
+body.dark .srn { color: #e8c878; }
+body.dark .srl { color: var(--text2); }
+body.dark .stages-table th { background: var(--surface2); color: #e8c878; border-bottom-color: var(--border-c); }
+body.dark .stages-table td { color: var(--text2); border-bottom-color: var(--border-c); }
+body.dark .stages-table td strong { color: #e8c878; }
+
+/* Theme toggle button */
+.theme-toggle {
+  position: fixed;
+  bottom: 1.2rem;
+  right: 1rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1.5px solid var(--border-c);
+  box-shadow: 0 3px 14px rgba(0,0,0,.18);
+  cursor: pointer;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: all .2s;
+}
+.theme-toggle:hover { transform: scale(1.1); }
+/* Hide toggle on splash screen */
+#splash ~ .theme-toggle { display: none; }
+</style>
+</head>
+<body>
+
+<!-- SPLASH -->
+<div id="splash">
+<div class="orb a"></div><div class="orb b"></div>
+<div class="si">
+<div class="sh">
+  <span class="sl">🪷</span>
+  <div class="st">Āyurveda</div>
+  <div class="sb">A Life of Balance · Maya Tiwari</div>
+  <p class="sq">"The purpose of Āyurveda is to sustain the healthy person and heal the diseased one, through the conscious maintenance of the cosmic rhythms that live within every human being."</p>
+</div>
+<div id="qc">
+  <!-- INTRO -->
+  <div id="qi">
+    <div class="qit">Discover Your Prakriti</div>
+    <p class="qib">In Āyurveda, your <strong>prakriti</strong> (constitution) is the unique blend of Vata, Pitta, and Kapha determined at conception and fixed for life. This quiz is drawn <strong>directly from Maya Tiwari's Body-Type Quiz Chart</strong> in Chapter 3 of the book.</p>
+    <p class="qib">Answer based on your <strong>lifelong tendencies</strong> — not how you feel right now. Six months after following Āyurvedic practices, reassess for a more accurate result.</p>
+    <div class="qtip"><strong>How to answer:</strong> Move down each of the 7 columns circling the attributes that most closely reflect you throughout your life. Choose whichever fits most consistently — it does not need to be a perfect match.</div>
+    <div class="qcols">
+      <div class="qcol">🩺 Skin &amp; Complexion</div>
+      <div class="qcol">💇 Hair Quality</div>
+      <div class="qcol">👁️ Eyes</div>
+      <div class="qcol">🏃 Body Frame &amp; Weight</div>
+      <div class="qcol">💅 Nails</div>
+      <div class="qcol">❤️ Emotional Temperament</div>
+      <div class="qcol">⚡ Under Stress</div>
+    </div>
+    <div style="text-align:center"><button class="bgo" onclick="startQuiz()">Begin the Quiz →</button></div>
+  </div>
+  <!-- RUNNING -->
+  <div id="qr">
+    <div class="qpr"><span class="qpl">Question <span id="qnum">1</span> of 7</span><span class="qpl" id="qcat"></span></div>
+    <div class="qpd" id="qdots"></div>
+    <div class="qpb"><div class="qpf" id="qfill"></div></div>
+    <div class="qcl" id="qcatlbl"></div>
+    <div class="qq" id="qtxt"></div>
+    <div class="qctx" id="qctx"></div>
+    <div class="qos" id="qopts"></div>
+    <div class="qnv">
+      <button class="bgh" id="qback" onclick="quizBack()">← Back</button>
+      <button class="bgo" id="qnext" onclick="quizNext()" disabled>Next →</button>
+    </div>
+  </div>
+  <!-- RESULT -->
+  <div id="qres">
+    <div class="rring" id="rring"></div>
+    <div class="rnm" id="rnm"></div>
+    <div class="rtp" id="rtp"></div>
+    <div class="rsm" id="rsm"></div>
+    <div class="rstit">Your Doshic Breakdown</div>
+    <div class="rsrow"><span class="rslbl">Vata</span><div class="rstrk"><div class="rsfl vf" id="rvb" style="width:0%"></div></div><span class="rspct" id="rvp">0%</span></div>
+    <div class="rsrow"><span class="rslbl">Pitta</span><div class="rstrk"><div class="rsfl pf" id="rpb" style="width:0%"></div></div><span class="rspct" id="rpp">0%</span></div>
+    <div class="rsrow"><span class="rslbl">Kapha</span><div class="rstrk"><div class="rsfl kf" id="rkb" style="width:0%"></div></div><span class="rspct" id="rkp">0%</span></div>
+    <div style="margin:.8rem 0 .4rem;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,247,240,.38)">Categories That Defined Your Type</div>
+    <div class="rchps" id="rchps"></div>
+    <div class="rnt" id="rnote"></div>
+    <div style="text-align:center;display:flex;flex-direction:column;gap:.7rem;align-items:center">
+      <button class="bgo" onclick="launchApp()">Open My Āyurveda Guide →</button>
+      <button class="bgh" onclick="retakeQuiz()">Retake the Quiz</button>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<!-- MAIN APP -->
+<div id="app">
+<div class="topbar">
+  <div class="tbl">🪷 Āyurveda</div>
+  <div class="tbp" onclick="retakeQuiz()"><span id="tbem">🌬️</span><span class="tbn" id="tbnm">Vata</span></div>
+</div>
+<div class="navtabs">
+  <div class="nt active" onclick="showPage('home')">Home</div>
+  <div class="nt" onclick="showPage('profile')">My Dosha</div>
+  <div class="nt" onclick="showPage('foods')">Food Guide</div>
+  <div class="nt" onclick="showPage('routine')">Routine</div>
+  <div class="nt" onclick="showPage('meals')">Meal Plans</div>
+  <div class="nt" onclick="showPage('learn')">Learn</div>
+  <div class="nt" onclick="showPage('chat')">Ask Vaidya</div>
+</div>
+
+<!-- HOME -->
+<div class="pg active" id="pg-home">
+  <div class="pge">Your Dashboard</div>
+  <h1 class="pgt">Welcome</h1>
+  <p class="pgs">Your complete Āyurvedic guide, drawn entirely from Maya Tiwari's teaching</p>
+  <div class="hbanner" id="hbanner"></div>
+  <div class="sh2">📋 Today's Sadhana</div>
+  <div class="card">
+    <div class="scw"><div class="sr" id="sring"><div class="srn" id="srnum">0</div></div><div class="srl">Practices complete today</div></div>
+    <div id="cklist"></div>
+  </div>
+  <div class="sh2" style="margin-top:1.5rem">🗺️ Explore Your Guide</div>
+  <div class="qgd">
+    <div class="qcd" onclick="showPage('profile')"><span class="qci">🔬</span><div class="qctt">My Dosha Profile</div><div class="qcds">Full constitutional analysis</div></div>
+    <div class="qcd" onclick="showPage('foods')"><span class="qci">🥗</span><div class="qctt">Complete Food Guide</div><div class="qcds">All 13 categories from the book</div></div>
+    <div class="qcd" onclick="showPage('routine')"><span class="qci">⏰</span><div class="qctt">Daily Sadhana</div><div class="qcds">Routine based on your dosha</div></div>
+    <div class="qcd" onclick="showPage('meals')"><span class="qci">🍲</span><div class="qctt">Seasonal Meal Plans</div><div class="qcds">Menus from the book</div></div>
+    <div class="qcd" onclick="showPage('learn')"><span class="qci">📚</span><div class="qctt">Learn Āyurveda</div><div class="qcds">All chapters explained</div></div>
+    <div class="qcd" onclick="showPage('chat')"><span class="qci">💬</span><div class="qctt">Ask Vaidya</div><div class="qcds">AI guide for your dosha</div></div>
+  </div>
+</div>
+
+<!-- PROFILE -->
+<div class="pg" id="pg-profile">
+  <div class="pge">Chapter 3 & 4 — Body Types &amp; Psychospiritual Nature</div>
+  <h1 class="pgt">My Dosha</h1>
+  <p class="pgs">Your complete constitutional profile drawn from Maya Tiwari's book</p>
+  <div class="dh" id="dhero"></div>
+  <div class="co gd"><div class="coi">🌿</div><div><div class="cot">What is Prakriti?</div><div class="cob">Your <strong>prakriti</strong> is your unique constitutional blueprint — the specific ratio of Vata, Pitta, and Kapha fixed at conception. It does not change over your lifetime. It describes your natural tendencies in body, mind, and spirit. Understanding it is the foundation of all Āyurvedic self-care. Your <strong>vikriti</strong> is your current state, which may differ from your prakriti due to stress, diet, or seasons. Āyurvedic healing restores vikriti back to prakriti.</div></div></div>
+  <div class="sh2">⚗️ Elements &amp; Physical Nature</div>
+  <div class="card" id="d-elements"></div>
+  <div class="sh2">🌟 Key Traits at a Glance</div>
+  <div class="trgd" id="d-traits"></div>
+  <div class="sh2">⏰ Pressure Windows — When to Take Special Care</div>
+  <div class="card" id="d-pressure"></div>
+  <div class="sh2">🌱 What Nurtures &amp; Restores You</div>
+  <div class="card" id="d-nurture"></div>
+  <div class="sh2">🧠 Psychological &amp; Spiritual Nature</div>
+  <div class="card" id="d-psych"></div>
+  <div class="sh2">🎯 Seasonal &amp; Daily Activities (from the book)</div>
+  <div class="card" id="d-activities"></div>
+  <div class="sh2">⚕️ Common Imbalance Signs</div>
+  <div class="co wm"><div class="coi">⚠️</div><div><div class="cot">Early Warning Signals</div><div class="cob">These are signs your dosha is going out of balance. They are signals to return to your foundational practices: routine, appropriate foods, rest, and oil massage.</div></div></div>
+  <div class="card" id="d-imbalance"></div>
+  <div style="text-align:center;margin-top:1.5rem"><button class="bou" onclick="retakeQuiz()">Retake the Quiz</button></div>
+</div>
+
+<!-- FOODS -->
+<div class="pg" id="pg-foods">
+  <div class="pge">Chapter 6 — Eating According to Your Body Type</div>
+  <h1 class="pgt">Complete Food Guide</h1>
+  <p class="pgs">All 13 food categories from the book's food charts, specific to your constitution</p>
+  <div class="co gd"><div class="coi">🔑</div><div><div class="cot">The Fundamental Principle</div><div class="cob"><strong>Like increases like — opposites restore balance.</strong> Your dosha has specific qualities (Vata is cold, dry, light; Pitta is hot, oily, sharp; Kapha is heavy, cool, dense). Foods with those same qualities aggravate your dosha. Foods with opposite qualities restore balance. This single principle explains every food recommendation in Āyurveda.</div></div></div>
+  <div class="co gn"><div class="coi">📊</div><div><div class="cot">Stages for Introducing Proper Foods (from book, p.73)</div><div class="cob">
+    <table class="stages-table">
+      <tr><th>Period</th><th>Major</th><th>Minor</th><th>Regressive</th></tr>
+      <tr><td>First 6 months</td><td>10 of 21 meals/week</td><td>8 of 21 meals</td><td>3 of 21 meals</td></tr>
+      <tr><td>Second 6 months</td><td>12 of 21 meals/week</td><td>8 of 21 meals</td><td>1 of 21 meals</td></tr>
+      <tr><td>After 1 year</td><td><strong>17 of 21 meals/week</strong></td><td>4 of 21 meals</td><td>None / very rarely</td></tr>
+    </table>
+  </div></div></div>
+  <div class="fleg">
+    <span><div class="fdot" style="background:#2e7d32"></div><strong>Major</strong> — everyday use, foundation of diet</span>
+    <span><div class="fdot" style="background:#c25000"></div><strong>Minor</strong> — occasional, a few times/week</span>
+    <span><div class="fdot" style="background:#9a0030"></div><strong>Regressive</strong> — avoid, most negative for your type</span>
+  </div>
+  <div class="co gn"><div class="coi">📋</div><div><div class="cot">How to Use This Guide</div><div class="cob" id="food-howto">...</div></div></div>
+  <div id="food-content"></div>
+  <div class="co wm" style="margin-top:1.5rem"><div class="coi">⚠️</div><div><div class="cot">Important Note</div><div class="cob">All dairy references in the book refer to <strong>organic products</strong>. Unrefined brown sugar refers to jaggery, gur, Sucanat, or non-commercial turbinado. Use fresh and seasonal foods wherever possible. Regressive category includes <em>all foods that are old, insect-eaten, frozen, dried, or canned</em> for all body types.</div></div></div>
+</div>
+
+<!-- ROUTINE -->
+<div class="pg" id="pg-routine">
+  <div class="pge">Chapters 4 &amp; 7 — Daily Sadhana &amp; Cycles of Nature</div>
+  <h1 class="pgt">Daily Sadhana</h1>
+  <p class="pgs">Your daily rhythm attuned to your constitutional nature and the cycles of nature</p>
+  <div class="co gd"><div class="coi">⏰</div><div><div class="cot">The Three Doshic Periods (from book)</div><div class="cob">
+    The day is divided into three doshic periods that repeat twice daily:<br><br>
+    <strong>Vata time: 2–6 a.m. and 2–6 p.m.</strong> — Mobile, kinetic, nervous energy.<br>
+    <strong>Kapha time: 6–10 a.m. and 6–10 p.m.</strong> — Heavy, stable, grounding energy.<br>
+    <strong>Pitta time: 10 a.m.–2 p.m. and 10 p.m.–2 a.m.</strong> — Sharp, transformative, digestive energy.<br><br>
+    Timing your activities to align with these natural rhythms is one of the most powerful preventive health practices in Āyurveda.
+  </div></div></div>
+  <div class="card" id="r-pressure"></div>
+  <div class="sh2">🕐 Daily Schedule</div>
+  <div class="tl" id="r-timeline"></div>
+  <div class="sh2">🏃 Exercise</div>
+  <div class="card" id="r-exercise"></div>
+  <div class="sh2">💆 Abhyanga — Daily Oil Self-Massage</div>
+  <div class="card" id="r-oil"></div>
+</div>
+
+<!-- MEALS -->
+<div class="pg" id="pg-meals">
+  <div class="pge">Chapter 7 — Eating with the Cycles of Nature</div>
+  <h1 class="pgt">Seasonal Meal Plans</h1>
+  <p class="pgs">Menus drawn directly from Maya Tiwari's seasonal menus chapter</p>
+  <div class="co gd"><div class="coi">🌱</div><div><div class="cot">Why Eating Seasonally Matters</div><div class="cob">Each season carries a dominant doshic energy. Your body naturally shifts with it. <strong>Spring</strong> (mid-March to mid-July) is Pitta/Kapha season. <strong>Summer</strong> is Pitta season. <strong>Autumn</strong> (mid-July to mid-November) is Vata season. <strong>Winter</strong> (mid-November to mid-March) is Kapha season. Eating with the seasons prevents doshic accumulation.<br><br><em>Note: The book provides 5 meals per day (2 snacks + 3 small meals) as transitional support. The Āyurvedic ideal is eventually 2 meals daily — one between 8–10 a.m. and one between 6–8 p.m.</em></div></div></div>
+  <div class="stabs" id="s-tabs"></div>
+  <div id="meal-content"></div>
+</div>
+
+<!-- LEARN -->
+<div class="pg" id="pg-learn">
+  <div class="pge">All Chapters — Maya Tiwari's Complete Teaching</div>
+  <h1 class="pgt">Learn Āyurveda</h1>
+  <p class="pgs">Every major concept from the book explained clearly — no prior knowledge needed</p>
+  <div id="learn-content"></div>
+</div>
+
+<!-- CHAT -->
+<div class="pg" id="pg-chat">
+  <div class="pge">Your AI Guide</div>
+  <h1 class="pgt">Ask Vaidya</h1>
+  <p class="pgs">Personalised guidance based on your constitution and Maya Tiwari's teaching</p>
+  <div class="cps" id="chatprompts"></div>
+  <div class="csh">
+    <div class="cms" id="chatmsgs">
+      <div class="msg a"><div class="msg-av">🪷</div><div class="mb2" id="chatwelcome">Namaste! Loading your guide...</div></div>
+    </div>
+    <div class="cbar">
+      <input class="cin" id="chatin" placeholder="Ask about your food, routine, balance, health..." onkeydown="if(event.key==='Enter')sendChat()">
+      <button class="csnd" id="chatsend" onclick="sendChat()">↑</button>
+    </div>
+  </div>
+  <div class="card"><div class="ch">💬 Good Questions to Ask</div><p>Ask about: <em>food, sleep, anxiety, oil massage, digestion, exercise, daily routine, seasonal guidance, imbalances, weight.</em> The Vaidya draws exclusively from Maya Tiwari's book for your specific constitution.</p></div>
+  <div class="card" style="margin-top:.8rem">
+    <div class="ch" style="font-size:1rem">🔑 Optional: Claude API Key</div>
+    <p style="font-size:.82rem;margin-bottom:.75rem">The Vaidya works fully without an API key using the book's content. To enable enhanced AI responses, enter your Anthropic API key below — it is stored only on your device.</p>
+    <div style="display:flex;gap:.5rem">
+      <input id="apikey-in" type="password" class="cin" placeholder="sk-ant-..." style="font-size:.8rem;flex:1" oninput="setApiKey(this.value)" value="">
+      <button class="bou" style="font-size:.75rem;padding:.45rem .9rem;white-space:nowrap" onclick="document.getElementById('apikey-in').type=document.getElementById('apikey-in').type==='password'?'text':'password'">Show</button>
+    </div>
+    <p style="font-size:.76rem;color:var(--mu);margin-top:.5rem">Get a free API key at <a href="https://console.anthropic.com" target="_blank" style="color:var(--tu)">console.anthropic.com</a></p>
+  </div>
+</div>
+</div><!-- /app -->
+
+<button class="theme-toggle" id="theme-btn" onclick="toggleTheme()" title="Toggle dark/light mode">🌙</button>
+
+
+<script>
+// DATA — loaded via JSON.parse for bulletproof string handling
+const QUIZ = JSON.parse("[{\"cat\": \"Skin\", \"ctx\": \"Skin reflects the primary elemental forces of your dosha. This is the first column in the book's quiz chart.\", \"q\": \"Which description most closely matches your skin throughout your life?\", \"opts\": [{\"b\": \"vb\", \"l\": \"Vata\", \"s\": \"Dry, cold, rough, leathery, grayish or dark-brown\", \"d\": \"Dry, cold, rough, leathery, grayish or dark-brown. Tans easily without burning. Prone to premature wrinkling. Sallow in cold weather.\", \"v\": 3, \"p\": 0, \"k\": 0}, {\"b\": \"pb\", \"l\": \"Pitta\", \"s\": \"Moderately oily, warm, yellowish or reddish \u2014 freckles, rashes, pimples\", \"d\": \"Moderately oily, warm. Yellowish or reddish tones. Prone to freckles, rashes, pimples, moles. Tans moderately.\", \"v\": 0, \"p\": 3, \"k\": 0}, {\"b\": \"kb\", \"l\": \"Kapha\", \"s\": \"Cool, soft, dense, oily, gleaming, pale \u2014 burns easily\", \"d\": \"Cool, soft, dense, oily, gleaming, pale or fair. Burns easily if over-exposed. Smooth, well-lubricated.\", \"v\": 0, \"p\": 0, \"k\": 3}]}, {\"cat\": \"Hair\", \"ctx\": \"Hair quality directly reveals the state of your bodily tissues. Second column in the book's quiz chart.\", \"q\": \"Which description best matches your natural hair \u2014 texture, colour, behaviour?\", \"opts\": [{\"b\": \"vb\", \"l\": \"Vata\", \"s\": \"Dry, scant, wiry, frizzy or tightly curled \u2014 dark, prone to breakage\", \"d\": \"Dry, thin, dull, wiry, frizzy, or tightly curled. Very fine or very coarse. Dark. Prone to breakage.\", \"v\": 3, \"p\": 0, \"k\": 0}, {\"b\": \"pb\", \"l\": \"Pitta\", \"s\": \"Straight, reddish or auburn \u2014 prone to premature greying or baldness\", \"d\": \"Straight, reddish, auburn, strawberry-blonde, or silver. Prone to premature greying or baldness. Fine and silky.\", \"v\": 0, \"p\": 3, \"k\": 0}, {\"b\": \"kb\", \"l\": \"Kapha\", \"s\": \"Abundant, wavy, thick, oily \u2014 blonde or jet black, strong and lustrous\", \"d\": \"Abundant, wavy, thick, oily. Blonde, dark brown, or jet black. Strong and lustrous. Rarely falls out.\", \"v\": 0, \"p\": 0, \"k\": 3}]}, {\"cat\": \"Eyes\", \"ctx\": \"The eyes are the organ of Pitta (fire). Third column in the book's quiz chart.\", \"q\": \"Which best describes your eyes?\", \"opts\": [{\"b\": \"vb\", \"l\": \"Vata\", \"s\": \"Small, narrow, dry or dull \u2014 gray, dark brown, unusual colour\", \"d\": \"Small, narrow, dry, itchy, or dull. Gray, dark brown, or unusual colour. Tends to blink rapidly.\", \"v\": 3, \"p\": 0, \"k\": 0}, {\"b\": \"pb\", \"l\": \"Pitta\", \"s\": \"Light brown, hazel or green \u2014 almond-shaped, alert, piercing\", \"d\": \"Light brown, hazel, or green. Almond-shaped, piercing, alert. Clear and pink-tinged sclera.\", \"v\": 0, \"p\": 3, \"k\": 0}, {\"b\": \"kb\", \"l\": \"Kapha\", \"s\": \"Big, bright, blue or deep black \u2014 sensual, clear, thick lashes\", \"d\": \"Big, bright, blue or deep black. Sensual and clear. Thick lashes. White sclera.\", \"v\": 0, \"p\": 0, \"k\": 3}]}, {\"cat\": \"Body Frame\", \"ctx\": \"Body frame and weight patterns reveal how your metabolism and bone structure are governed. Fourth column in the book's quiz chart.\", \"q\": \"Which best describes your natural body build and weight patterns throughout your life?\", \"opts\": [{\"b\": \"vb\", \"l\": \"Vata\", \"s\": \"Very thin or tall \u2014 joints protrude, narrow frame, loses weight easily\", \"d\": \"Very short or very tall. Thin, underweight, joints protrude. Narrow frame, sharp or bent nose. Loses weight easily.\", \"v\": 3, \"p\": 0, \"k\": 0}, {\"b\": \"pb\", \"l\": \"Pitta\", \"s\": \"Medium, toned, athletic \u2014 gains weight evenly, aquiline nose\", \"d\": \"Medium build, toned, athletic. Aquiline nose. Well-proportionate. Gains weight evenly. Can gain or lose with relative ease.\", \"v\": 0, \"p\": 3, \"k\": 0}, {\"b\": \"kb\", \"l\": \"Kapha\", \"s\": \"Strong, compact, heavy \u2014 big thighs and chest, gains weight easily\", \"d\": \"Strong, compact, heavy, or wide frame. Big thighs, buttocks, chest. Gains weight easily in large mounds. Struggles to lose.\", \"v\": 0, \"p\": 0, \"k\": 3}]}, {\"cat\": \"Nails\", \"ctx\": \"Nails are a diagnostic window into the health of the bones and doshas. Fifth column in the book's quiz chart.\", \"q\": \"Which best describes your nails?\", \"opts\": [{\"b\": \"vb\", \"l\": \"Vata\", \"s\": \"Dry, brittle, ridged \u2014 tendency to bite nails, slow to grow\", \"d\": \"Dry, brittle, rough, ridged. A tendency to bite nails. Break or crack easily. Slow to grow.\", \"v\": 3, \"p\": 0, \"k\": 0}, {\"b\": \"pb\", \"l\": \"Pitta\", \"s\": \"Soft, pliable, reddish-yellowish \u2014 well-shaped and well-formed\", \"d\": \"Soft, pliable, well-formed, reddish-yellowish. Medium strength. Well-shaped.\", \"v\": 0, \"p\": 3, \"k\": 0}, {\"b\": \"kb\", \"l\": \"Kapha\", \"s\": \"Strong, thick, smooth, pale \u2014 well-lubricated, grow quickly\", \"d\": \"Strong, thick, smooth, pale, well-lubricated. Grow quickly. Rarely break.\", \"v\": 0, \"p\": 0, \"k\": 3}]}, {\"cat\": \"Emotional Temperament\", \"ctx\": \"The doshas shape our psychological nature as profoundly as our physical body. Sixth column in the book's quiz chart.\", \"q\": \"Which set of traits best reflects your natural emotional character in everyday life when balanced?\", \"opts\": [{\"b\": \"vb\", \"l\": \"Vata\", \"s\": \"Fearful, anxious, restless, indecisive \u2014 but spiritually perceptive and introspective\", \"d\": \"Naturally fearful or anxious. Indecisive, restless, fidgety. Quick to learn but poor memory. Spiritually perceptive and introspective when balanced.\", \"v\": 3, \"p\": 0, \"k\": 0}, {\"b\": \"pb\", \"l\": \"Pitta\", \"s\": \"Hot, irritable, acidic, arrogant \u2014 but intelligent, bright, successful\", \"d\": \"Intensely driven, competitive, success-oriented. Quick to anger. Alert, intelligent, precise. Excellent at leadership. Bright and successful when balanced.\", \"v\": 0, \"p\": 3, \"k\": 0}, {\"b\": \"kb\", \"l\": \"Kapha\", \"s\": \"Stable, attached, stubborn at times \u2014 but nurturing, calm, forgiving\", \"d\": \"Naturally calm, stable, loving, and forgiving. Methodical with good endurance. Can be stubborn or overly attached. Contemplative and maternal when balanced.\", \"v\": 0, \"p\": 0, \"k\": 3}]}, {\"cat\": \"Under Stress\", \"ctx\": \"The stress response is one of the most reliable indicators of constitutional type. Seventh and final column in the book's quiz chart.\", \"q\": \"When seriously stressed or overwhelmed, what typically happens to you?\", \"opts\": [{\"b\": \"vb\", \"l\": \"Vata\", \"s\": \"Insomnia, paranoia, restlessness, physical pain, constipation\", \"d\": \"Insomnia, paranoia, physical pain, constipation, weight loss. Increasingly restless, fearful, and anxious. May lose appetite.\", \"v\": 3, \"p\": 0, \"k\": 0}, {\"b\": \"pb\", \"l\": \"Pitta\", \"s\": \"Hot, arrogant, acidic \u2014 violent dreams, excess sweat, ulcers\", \"d\": \"Violent dreams, excess sweating, strong body odour, hot arrogance. High stomach acid, ulcers, diarrhoea. Addiction to intoxicants.\", \"v\": 0, \"p\": 3, \"k\": 0}, {\"b\": \"kb\", \"l\": \"Kapha\", \"s\": \"Oversleeps, overeats, greedy, stubborn, water retentive\", \"d\": \"Oversleeping, overeating, greedy, stubborn, lazy. Water retention. Inertia. Becomes deeply withdrawn.\", \"v\": 0, \"p\": 0, \"k\": 3}]}]");
+const D = JSON.parse("{\"vata\": {\"name\": \"Vata\", \"emoji\": \"\ud83c\udf2c\ufe0f\", \"col\": [\"#3A7A9B\", \"#1A5A7B\"], \"sym\": \"V\", \"tagline\": \"\\\"Swift as a deer, cold as ice \u2014 such is the nature of Vata.\\\" \u2014 Maya Tiwari\", \"summary\": \"Vata is composed of Air and Space \u2014 the force of movement governing all functions of the body. When balanced: creative, joyful, spiritually perceptive. When out of balance: anxiety, insomnia, and scattered energy.\", \"elements\": \"<p>Vata's primary element is <strong>Air (V\u0101yu)</strong> contained within <strong>Space (\u0100k\u0101sha)</strong>. Air is kinetic force governing all movement \u2014 every breath, nerve impulse, and circulation.</p><p>Vata governs the <strong>colon, lower back, hips, thighs, legs, bones, nervous system, and the sense of touch</strong>. The lower body is Vata's primary physiological territory.</p><p>Vata's qualities: <em>dry, light, cold, rough, subtle, mobile, and erratic</em>. These accumulate when Vata is aggravated by cold weather, irregular eating, excessive travel, or insufficient sleep.</p>\", \"traits\": [{\"l\": \"Body Type\", \"v\": \"<strong>Very thin, tall, or short</strong> \u2014 joints protrude, narrow frame, irregular features\"}, {\"l\": \"Sleep\", \"v\": \"<strong>4\u20136 hours nightly, on the left side</strong> \u2014 light, easily disturbed, difficulty falling asleep\"}, {\"l\": \"Appetite\", \"v\": \"<strong>Variable and irregular</strong> \u2014 some days ravenous, others minimal hunger\"}, {\"l\": \"Mind\", \"v\": \"<strong>Quick to learn but poor memory</strong> \u2014 creative, enthusiastic, sensitive to sounds\"}, {\"l\": \"Under Stress\", \"v\": \"<strong>Insomniac, paranoid, restless</strong> \u2014 physical pain, constipation, weight loss\"}, {\"l\": \"Natural Gifts\", \"v\": \"<strong>Spiritually perceptive, introspective, disciplined</strong> \u2014 greatest spiritual potential of all three types\"}], \"pressure\": \"<p>Vata's pressure times are <strong>2\u20136 a.m. and 2\u20136 p.m.</strong> \u2014 when Vata is most active in the universe.</p><p><strong>Morning (2\u20136 a.m.):</strong> Classic Vata insomnia window. A consistent 10 p.m. bedtime ensures you are asleep before this window.</p><p><strong>Afternoon (2\u20136 p.m.):</strong> Mid-afternoon energy crash or anxiety is normal. Keep this window lighter and nap briefly (20 mins) if possible.</p><p><strong>Autumn season:</strong> Most vulnerable season \u2014 cold, dry, windy conditions directly mirror Vata's qualities. Strengthen routine from August onwards.</p>\", \"pressure_cells\": [{\"l\": \"Peak Daily Hours\", \"v\": \"2\u20136 a.m. \u00b7 2\u20136 p.m.\"}, {\"l\": \"Heightened Season\", \"v\": \"Autumn (mid-Sept to mid-Nov)\"}, {\"l\": \"Vulnerable Life Stage\", \"v\": \"Old age (56\u201377 years)\"}, {\"l\": \"Aggravated By\", \"v\": \"Cold, irregular schedule, travel, fasting, dry foods\"}], \"nurture\": \"<p>Because like increases like, Vata is soothed by its opposite qualities: <strong>warmth, moisture, oil, stability, and regularity</strong>.</p><p>Always eat warm, cooked foods (never raw salads or cold meals). Favour sweet, salty, and sour tastes. Apply warm sesame oil daily (abhyanga).</p><p>But the most potent medicine for Vata is <strong>a consistent daily routine</strong> \u2014 fixed times for waking, eating, and sleeping every single day. Maya Tiwari writes: <em>\\\"Regularity is the greatest gift you can give to a Vata constitution.\\\"</em></p>\", \"psych\": \"<p>Vata has <strong>the greatest potential among all three doshas for attaining a profound spiritual life</strong>. Vata types are natural teachers, philosophers, lecturers, musicians, law enforcers, and counsellors. They are the heart and guts of any organisation.</p><p>The most common mistake of Vata types is attempting to keep pace with Pitta and Kapha routines. <strong>Self-acceptance is Vata's central healing lesson.</strong></p><p>Vata is governed by the <strong>heart chakra (anahata)</strong> and throat chakra (vishuddha). Most sensitive to sound of all three types: harsh sounds disturb, natural sounds are deeply healing.</p>\", \"activities\": \"<p><strong>Ideal meal times (from book):</strong> Breakfast at 7 a.m., lunch at 12 noon, snack at 4 p.m., full dinner at 6 p.m. Ideal bedtime: 10 p.m.</p><p><strong>Exercise:</strong> Yoga asanas, tai chi, gentle walks, qigong, idle swimming, hot Jacuzzi dips, occasional running, and golfing. Vata does NOT need intense exertion.</p><p><strong>Afternoon nap:</strong> Between 2 and 4 p.m. \u2014 nap briefly or maintain a lighter schedule.</p>\", \"imbalances\": [\"Dry, rough, or cracking skin and lips\", \"Constipation, bloating, or abdominal gas\", \"Insomnia or disturbed, restless sleep\", \"Anxiety, fearfulness, or excessive worry\", \"Joint pain, cracking joints, or lower back stiffness\", \"Scattered thinking, poor concentration\", \"Extreme sensitivity to cold, wind, or loud sounds\", \"Erratic or lost appetite\", \"Unexplained weight loss\"], \"exercise\": \"<p>Vata benefits from <strong>gentle, grounding, warming exercise</strong>. Best activities: yoga asanas, tai chi, gentle walks, qigong, idle swimming, hot Jacuzzi dips, occasional running, and golfing.</p><p>Vata types must <strong>avoid over-exercising</strong>. Exercise daily but moderately \u2014 end feeling energised, not depleted.</p>\", \"oil\": \"<p>The <strong>best oil for Vata is sesame oil</strong> (warm, heavy, grounding). The Vata abhyanga should be slow, gentle, and rhythmic. Use generous amounts of slightly warmed oil. Allow it to soak for 20\u201330 minutes before bathing.</p><p>Regular abhyanga directly nourishes the nervous system, pacifies anxiety, prevents premature ageing, and promotes deep sleep.</p>\", \"routine_why\": \"<p>For Vata, routine is not a lifestyle preference \u2014 it is the primary therapeutic intervention. A consistent daily schedule creates the container that Vata's air element needs. Fixed wake times, meal times, and sleep times act like an anchor for the nervous system.</p>\", \"routine_pressure\": \"<p>Your key pressure windows are <strong>2\u20136 a.m.</strong> (when insomnia strikes) and <strong>2\u20136 p.m.</strong> (when mental fatigue peaks). A 10 p.m. bedtime ensures sleep before the Vata night period.</p>\", \"routine\": [{\"t\": \"6:00\u20137:00 a.m.\", \"n\": \"Rise gently \u2014 consistent wake time\", \"d\": \"Wake at the same time every day. Sit quietly for a few minutes before getting up. Begin without screens or stimulation.\", \"pk\": false}, {\"t\": \"6:30\u20137:30 a.m.\", \"n\": \"Morning self-care ritual\", \"d\": \"Tongue scraping. Warm sesame oil pulling. Warm ginger or tulsi tea. Daily abhyanga \u2014 warm sesame oil massage, 10\u201320 minutes. Warm shower after.\", \"pk\": false}, {\"t\": \"2:00\u20136:00 a.m.\", \"n\": \"Vata night window \u2014 protect sleep\", \"d\": \"If awake during this window, your Vata is aggravated. Classic Vata insomnia window. Warm milk with nutmeg before bed and consistent 10 p.m. bedtime address this directly.\", \"pk\": true}, {\"t\": \"7:00\u20138:00 a.m.\", \"n\": \"Warm, nourishing breakfast \u2014 never skip\", \"d\": \"Vata absolutely requires breakfast. Choose warm, moist, cooked foods: oatmeal, wheat porridge with cardamom, warm rice with coconut milk. Never cold cereal.\", \"pk\": false}, {\"t\": \"12:00\u20131:00 p.m.\", \"n\": \"Main meal \u2014 largest of the day\", \"d\": \"Lunch should be the largest, warmest meal. Warm soups, grains with ghee, root vegetables, warming spices. Sit down, eat slowly, brief rest after.\", \"pk\": false}, {\"t\": \"2:00\u20134:00 p.m.\", \"n\": \"Afternoon Vata window \u2014 rest or nap\", \"d\": \"Energy dips during this window \u2014 normal for Vata. Brief 20-minute nap if possible. Keep afternoon gentle.\", \"pk\": true}, {\"t\": \"4:00 p.m.\", \"n\": \"Small snack or herbal tea\", \"d\": \"Warm almond milk, ginger tea, or a small handful of soaked nuts. Prevents blood sugar crashes during the Vata afternoon window.\", \"pk\": false}, {\"t\": \"6:00\u20137:00 p.m.\", \"n\": \"Light, warm dinner\", \"d\": \"Lighter than lunch but still warm and cooked. Soups, kitchari, warm vegetable dishes. Eat before 7 p.m.\", \"pk\": false}, {\"t\": \"7:30 p.m.\", \"n\": \"Evening warm brew \u2014 essential for Vata\", \"d\": \"Warm saffron milk with cardamom, or almond and nutmeg brew. This evening drink is deeply settling for the Vata nervous system.\", \"pk\": false}, {\"t\": \"8:00\u20139:30 p.m.\", \"n\": \"Calm evening \u2014 no stimulation\", \"d\": \"Gentle reading, light music, warm baths, or restorative yoga. No screens, no intense conversations, no work.\", \"pk\": false}, {\"t\": \"10:00 p.m.\", \"n\": \"Firm bedtime \u2014 non-negotiable\", \"d\": \"Consistent 10 p.m. bedtime is one of the most powerful Vata practices. Being asleep before the Vata period (2 a.m.) ensures the deepest, most restorative sleep.\", \"pk\": false}], \"seasons\": {\"Spring\": \"Spring gently eases Vata as warmth returns. Maintain warming oils and spices. You may gradually introduce slightly lighter foods, but continue cooking everything well.\", \"Summer\": \"Summer warmth is genuinely welcome for Vata. You can enjoy sweet ripe fruits. Still keep everything warm and cooked \u2014 avoid cold or iced drinks even in summer.\", \"Autumn\": \"Your most vulnerable season. Cold, dry, windy conditions directly aggravate all Vata qualities. Strict routine, daily oil massage, very warm and moist foods, and early consistent bedtimes are essential.\", \"Winter\": \"Very nourishing for Vata \u2014 heavy, oily, warm, and substantial foods are exactly right. Soups, stews, root vegetables, ghee, and warming spices form the foundation.\"}, \"food_howto\": \"<p>For Vata, approach the food charts <strong>gradually</strong>. Begin by increasing Major foods to form the basis of most meals, then reduce Regressive foods over time.</p><p><strong>How you cook matters as much as what you cook.</strong> Vata needs warm, cooked, moist, and oily preparations. A food that is Major for Vata but eaten raw or cold loses most of its benefit. Prioritise soups, stews, and well-cooked dishes with generous amounts of warming oil or ghee.</p>\", \"prompts\": [\"What should I eat this season?\", \"Why am I feeling anxious?\", \"I cannot sleep \u2014 what helps?\", \"How do I start the oil massage?\", \"Which season is hardest for me?\"], \"foods\": {\"Vegetables\": {\"note\": \"Use fresh and seasonal vegetables.\", \"maj\": [\"Artichoke\", \"Asparagus\", \"Bok choy\", \"Carrots\", \"Daikon\", \"Green beans\", \"Landcress\", \"Leeks (cooked)\", \"Onion (cooked)\", \"Pumpkin\", \"Summer squash (yellow crookneck, zucchini)\", \"Sweet potatoes\", \"Watercress\", \"Winter squash (acorn, buttercup, butternut)\"], \"min\": [\"Broccoli\", \"Burdock root (cooked moist)\", \"Cassava\", \"Collards\", \"Corn (fresh)\", \"Cucumber (seedless)\", \"Gourd squash\", \"Jerusalem artichoke\", \"Jicama\", \"Kale (well cooked)\", \"Karela\", \"Lettuce\", \"Mustard greens\", \"Parsnips\", \"Plantain\", \"Radishes\", \"Spinach\", \"Sprouts\", \"Taro root\", \"Turnip greens\", \"Winter squash (spaghetti)\"], \"reg\": [\"Beet greens\", \"Bell peppers\", \"Brussels sprouts\", \"Cabbage\", \"Cauliflower\", \"Celery\", \"Eggplant\", \"Endive\", \"Kohlrabi\", \"Mushrooms\", \"Onion (raw)\", \"Peas\", \"Potatoes (white)\", \"Rutabaga\", \"Swiss chard\", \"Tomatoes\", \"Turnips\"]}, \"Fruits\": {\"note\": \"Use fresh and seasonal fruits.\", \"maj\": [\"Apricots\", \"Avocado\", \"Bananas\", \"Berries\", \"Cherries\", \"Coconut\", \"Dates\", \"Figs (fresh)\", \"Grapefruit\", \"Kiwi\", \"Lemons\", \"Limes\", \"Mango\", \"Melons\", \"Oranges\", \"Papaya\", \"Peaches\", \"Pineapple\", \"Plums\", \"Rhubarb\", \"Soursop\", \"Tamarind\", \"Tangerines\"], \"min\": [\"Apples\", \"Cranberries\", \"Dried fruits (cooked)\", \"Pears\", \"Pomegranate\", \"Quince\", \"Raisins (cooked)\"], \"reg\": [\"Persimmon\", \"Prunes\", \"Watermelon\"]}, \"Grains (All Year)\": {\"note\": \"V types should avoid a mono-diet of brown rice.\", \"maj\": [\"Basmati rice (brown or white)\", \"Brown rice (all grains or sweet)\", \"Oats (whole cooked)\", \"Sushi rice (white)\", \"Wheat berries\"], \"min\": [\"Amaranth\", \"Barley\", \"Buckwheat\", \"Cereals (dried)\", \"Oats (dry)\", \"Quinoa\", \"Rye\"], \"reg\": [\"Corn\", \"Millet\"]}, \"Processed Grains (All Year)\": {\"note\": \"\", \"maj\": [], \"min\": [\"Bulgur\", \"Couscous\", \"Mochi (pounded sweet rice)\", \"Oats (rolled or steel-cut, cooked)\", \"Pasta (whole wheat)\", \"Rice flour\", \"Udon noodles\", \"Unbleached white flour\", \"Whole wheat flour\"], \"reg\": []}, \"Legumes, Beans & Soybean Derivatives\": {\"note\": \"\", \"maj\": [\"Aduki beans\", \"Mung dhal (split or whole)\", \"Tofu (cooked)\", \"Toor dhal\"], \"min\": [\"Black beans\", \"Black chickpeas\", \"Muth beans\"], \"reg\": [\"Black-eyed peas\", \"Chickpeas\", \"Kidney beans\", \"Lentils (brown or red)\", \"Lima beans\", \"Navy beans\", \"Pinto beans\", \"Soybeans\", \"Split peas (green or yellow)\", \"Tempeh\", \"Urad dhal\", \"White beans\"]}, \"Nuts & Seeds\": {\"note\": \"\", \"maj\": [], \"min\": [\"Almonds\", \"Brazil nuts\", \"Cashews\", \"Chestnuts\", \"Filberts\", \"Macadamia\", \"Peanuts\", \"Pecans\", \"Pine nuts\", \"Pistachios\", \"Pumpkin seeds\", \"Sesame seeds (roasted)\", \"Sunflower seeds\", \"Walnuts\"], \"reg\": []}, \"Dairy\": {\"note\": \"All dairy references refer to organic products.\", \"maj\": [\"Buttermilk\", \"Cottage cheese\", \"Cow milk (certified raw)\", \"Ghee\", \"Yogurt\"], \"min\": [\"Cheeses (hard or soft)\", \"Goat milk\", \"Ice cream (homemade)\"], \"reg\": [\"Dairy products (commercial or powdered)\", \"Sour cream\"]}, \"Oils & Fats\": {\"note\": \"\", \"maj\": [\"Almond oil\", \"Canola\", \"Sesame (dark or light)\", \"Soy\", \"Sunflower\"], \"min\": [\"Coconut\", \"Mustard\", \"Olive\", \"Safflower\", \"Walnut\"], \"reg\": [\"Animal fats\", \"Corn oil\", \"Vegetable (mixed)\"]}, \"Sweeteners\": {\"note\": \"Never cook with honey \u2014 becomes toxic when heated.\", \"maj\": [\"Amasake (rice milk)\", \"Brown rice syrup\", \"Brown sugar (unrefined)\", \"Dates\", \"Fruit juice concentrates\", \"Honey (raw and uncooked)\", \"Maple syrup\", \"Sucanat\", \"Sugarcane juice\"], \"min\": [\"Barley malt\", \"Dried fruits cooked (apricots, bananas, papaya, peaches, raisins)\", \"Molasses\"], \"reg\": [\"Honey (cooked)\", \"Sugar substitutes (saccharin, NutraSweet)\", \"White sugar\"]}, \"Herbs, Spices & Flavourings\": {\"note\": \"\", \"maj\": [\"Almond extract\", \"Anise\", \"Asafoetida\", \"Basil\", \"Bay leaf\", \"Black cumin\", \"Black pepper\", \"Cardamom\", \"Cinnamon\", \"Cloves\", \"Coriander\", \"Cumin\", \"Curry powder\", \"Dill (leaves or seed)\", \"Fennel\", \"Garam masala\", \"Ginger (dried or fresh)\", \"Mustard seeds\", \"Nutmeg\", \"Oregano\", \"Paprika\", \"Peppermint\", \"Rosemary\", \"Saffron\", \"Sage\", \"Tamarind\", \"Thyme\", \"Turmeric\", \"Vanilla\"], \"min\": [\"Cayenne\", \"Cilantro\", \"Curry leaves\", \"Fenugreek\", \"Garlic\", \"Horseradish\", \"Mint\", \"Parsley\"], \"reg\": [\"Extremely bitter and astringent herbs\"]}, \"Condiments\": {\"note\": \"Pickles are best for Vata types.\", \"maj\": [\"Chutney (coconut or mango)\", \"Daikon grated\", \"Gomasio\", \"Horseradish\", \"Mirin\", \"Mustard (non-commercial)\", \"Olives (black or green)\", \"Pickles (ginger, lime, or herbal)\", \"Rock salt\", \"Sea salt\", \"Tamarind\", \"Umeboshi plum\", \"Vinegar (brown rice or herbal)\"], \"min\": [\"Chilli pepper\", \"Cilantro\", \"Coconut grated\", \"Coconut milk\", \"Rose water\", \"Tamari\"], \"reg\": [\"Garlic (raw)\", \"Ketchup\", \"Mayonnaise (commercial)\", \"Onion (raw)\", \"Preservatives\", \"Salt (iodized)\"]}, \"Seaweeds\": {\"note\": \"Soak and rinse thoroughly before use.\", \"maj\": [\"Arame\", \"Hijiki\", \"Kelp\", \"Kombu\", \"Wakame\"], \"min\": [\"Agar-agar\", \"Blue-green algae\", \"Dulse\", \"Seaware\"], \"reg\": []}, \"Brews & Beverages\": {\"note\": \"Drinks should not be cold. Dilute most fruit juices with water for Vata.\", \"maj\": [\"Almond milk\", \"Aloe vera juice\", \"Apricot juice\", \"Berry juice\", \"Carrot juice\", \"Cherry juice\", \"Coconut milk\", \"Date shake\", \"Grape juice\", \"Grapefruit juice\", \"Lemonade\", \"Mango juice\", \"Orange juice\", \"Papaya juice\", \"Peach juice\", \"Pineapple juice\"], \"min\": [\"Apple juice\", \"Caffeinated drinks\", \"Carob drinks\", \"Lassi (sweet yogurt drink)\", \"Milk shakes\"], \"reg\": [\"Carbonated drinks\", \"Cold drinks\", \"Cranberry juice\", \"Pear juice\", \"Prune juice\", \"Tomato juice\"]}, \"Teas\": {\"note\": \"Do not use chamomile if allergic to ragweed.\", \"maj\": [\"Ajwan\", \"Alfalfa\", \"Bancha (twig)\", \"Basil\", \"Chamomile\", \"Cinnamon\", \"Cloves\", \"Comfrey\", \"Elder flowers\", \"Eucalyptus\", \"Fennel\", \"Ginger\", \"Ginseng\", \"Lavender\", \"Lemon balm\", \"Licorice\", \"Lotus\", \"Marshmallow\", \"Orange peel\", \"Peppermint\", \"Rose flowers\", \"Rosehips\", \"Saffron\", \"Sage\", \"Spearmint\"], \"min\": [\"Blackberry\", \"Borage\", \"Hibiscus\", \"Hops\", \"Jasmine\", \"Nettle\", \"Passionflower\", \"Raspberry\", \"Red clover\", \"Strawberry\", \"Violet\"], \"reg\": [\"Burdock\", \"Corn silk\", \"Dandelion\", \"Mormon tea\", \"Yarrow\"]}}, \"meals\": {\"Spring\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 7\u20138 a.m.\", \"ti\": \"Cream of Wheat Porridge with raisins\", \"it\": \"Cream of Wheat Porridge with raisins \u00b7 or Amasake and Cardamom Pie \u00b7 Warm spice tea\", \"nt\": \"\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 12\u20131 p.m.\", \"ti\": \"Carrot and Broccoli Soup\", \"it\": \"Carrot and Broccoli Soup with moist wheat bread \u00b7 Fresh fruits with yogurt \u00b7 1 glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 4\u20134:30 p.m.\", \"ti\": \"Lemon balm tea\", \"it\": \"1 cup lemon balm tea \u00b7 Ginger cookies\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Seitan, Daikon and Carrot Stew\", \"it\": \"Seitan, Daikon and Carrot Stew with brown basmati rice \u00b7 1 glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 7\u20137:30 p.m.\", \"ti\": \"Warm Saffron Milk\", \"it\": \"1 cup Warm Saffron Milk or Rose Flower Tea\", \"nt\": \"Do not skip \u2014 essential for settling the Vata nervous system.\"}], \"Summer\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 7\u20138 a.m.\", \"ti\": \"Masala Dosa or Rice Idli\", \"it\": \"Masala Dosa or Rice Idli with Green Ginger and Coconut Chutney \u00b7 yogurt and fruits\", \"nt\": \"Summer warmth is welcome for Vata. Enjoy cooling fruits while keeping food cooked and warm.\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 12\u20131 p.m.\", \"ti\": \"Whole wheat noodles with Pesto\", \"it\": \"Whole wheat noodles with Pesto \u00b7 Sauteed Asparagus with mirin \u00b7 1 glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 4\u20134:30 p.m.\", \"ti\": \"Peppermint tea\", \"it\": \"1 cup peppermint tea \u00b7 Fruit Cobbler\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Almond and Carrot Rice Salad\", \"it\": \"Almond and Carrot Rice Salad \u00b7 Carrot and Oat Sauce \u00b7 Vegetable Stir-Fry\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 7\u20137:30 p.m.\", \"ti\": \"Warm Saffron Milk\", \"it\": \"Warm Saffron Milk or Warm Spiced Soy Milk\", \"nt\": \"Still warm even in summer \u2014 avoid cold drinks at night.\"}], \"Autumn\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 7\u20138 a.m.\", \"ti\": \"Wheat Berry Porridge\", \"it\": \"Wheat Berries and Cloves with Gomasio \u00b7 1 cup Hot Milk Tea (Chai)\", \"nt\": \"Your most critical season. Begin strengthening your routine in August before autumn arrives.\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 12\u20131 p.m.\", \"ti\": \"Leek and Potato Soup\", \"it\": \"Leek, Potato, and Barley Soup with Chapati \u00b7 Cooked fruits \u00b7 1 cup ginseng tea\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 4\u20134:30 p.m.\", \"ti\": \"Rosehips tea\", \"it\": \"1 cup rosehips tea \u00b7 Choice of pistachio, hazelnuts, or walnuts\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Creamed Squash\", \"it\": \"Creamed Squash with Steamed Artichokes \u00b7 Cumin Quinoa\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 7\u20137:30 p.m.\", \"ti\": \"Warm Saffron Milk\", \"it\": \"Warm Saffron Milk \u2014 the most important evening brew of the year for Vata in autumn.\", \"nt\": \"\"}], \"Winter\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 7\u20138 a.m.\", \"ti\": \"Cream of Wheat Porridge\", \"it\": \"Cream of Wheat Porridge \u00b7 1 cup Hot Morning Booster \u00b7 Avocado toast with Ghee\", \"nt\": \"Winter calls for the heaviest, warmest, most nourishing Vata foods.\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 12\u20131 p.m.\", \"ti\": \"Leek, Potato and Barley Soup\", \"it\": \"Leek, Potato, and Barley Soup with Chapati \u00b7 Sweet Rice and Aduki Beans \u00b7 Glazed Carrots\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 4\u20134:30 p.m.\", \"ti\": \"Hot Milk Tea (Chai)\", \"it\": \"1 cup Hot Milk Tea (Chai) \u00b7 Salted cashews \u00b7 Date Bread Pudding\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Aduki and Shallot Dhal\", \"it\": \"Aduki and Shallot Dhal \u00b7 Sesame Rice \u00b7 Cilantro and Parsley Chutney\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 7\u20137:30 p.m.\", \"ti\": \"Warm Almond and Nutmeg Brew\", \"it\": \"1 cup Warm Almond and Nutmeg Brew or Warm Saffron Milk\", \"nt\": \"\"}]}}, \"pitta\": {\"name\": \"Pitta\", \"emoji\": \"\ud83d\udd25\", \"col\": [\"#B86820\", \"#7A3A00\"], \"sym\": \"P\", \"tagline\": \"\\\"The brilliance of a raging fire dragon in the city of sparkling gems \u2014 such is the nature of Pitta.\\\" \u2014 Maya Tiwari\", \"summary\": \"Pitta is composed of Fire and Water \u2014 the force of transformation governing metabolism, intelligence, and digestion. When balanced: brilliant, decisive, purposeful. When out of balance: anger, inflammation, and arrogance.\", \"elements\": \"<p>Pitta is composed of <strong>Fire (Tejas)</strong> and <strong>Water (Apas)</strong> \u2014 with fire being primary. Fire transforms raw materials into something useable.</p><p>Pitta governs the <strong>small intestine, liver, spleen, stomach, blood, eyes, and the sense of sight</strong>. Its primary seat is the small intestine and the liver.</p><p>Pitta qualities: <em>hot, sharp, light, oily, liquid, and spreading</em>. These accumulate when you eat spicy or fermented foods, compete intensely, or suppress emotions.</p>\", \"traits\": [{\"l\": \"Body Type\", \"v\": \"<strong>Medium, toned, athletic</strong> \u2014 well-proportioned, aquiline nose, gains/loses weight moderately\"}, {\"l\": \"Sleep\", \"v\": \"<strong>6\u20138 hours nightly, on the back</strong> \u2014 can sleep in later; vivid, intense dreams\"}, {\"l\": \"Appetite\", \"v\": \"<strong>Enormous and consistent</strong> \u2014 irritable if meals delayed; digestive system peaks at noon and midnight\"}, {\"l\": \"Mind\", \"v\": \"<strong>Sharp, focused, decisive</strong> \u2014 analytical, precise, natural leader\"}, {\"l\": \"Under Stress\", \"v\": \"<strong>Hot, arrogant, acidic</strong> \u2014 violent dreams, excess sweat, ulcers, addiction to intoxicants\"}, {\"l\": \"Natural Gifts\", \"v\": \"<strong>Intelligence, leadership, precision, brilliance</strong> \u2014 greatest capacity for sattvic (harmonious) mind\"}], \"pressure\": \"<p>Pitta pressure window: <strong>10 a.m.\u20132 p.m.</strong> \u2014 when the sun is highest and digestive fire most active. Most productive window but most prone to overextension.</p><p>The night Pitta window (10 p.m.\u20132 a.m.) explains why Pitta types get a second wind late at night. This depletes adrenal function significantly. A firm 10 p.m. bedtime is essential.</p><p><strong>Summer (mid-March to mid-July) is your most challenging season</strong> \u2014 external heat amplifies internal Pitta fire.</p>\", \"pressure_cells\": [{\"l\": \"Peak Daily Hours\", \"v\": \"10 a.m.\u20132 p.m. \u00b7 10 p.m.\u20132 a.m.\"}, {\"l\": \"Heightened Season\", \"v\": \"Spring/Summer (mid-March to mid-July)\"}, {\"l\": \"Vulnerable Life Stage\", \"v\": \"Prime working years (27\u201342 years)\"}, {\"l\": \"Aggravated By\", \"v\": \"Heat, spicy food, sour/fermented foods, competition, suppressed emotion\"}], \"nurture\": \"<p>Pitta is pacified by its opposite qualities: <strong>coolness, heaviness, mildness, moderation, and rest</strong>. The instinct of Pitta is to push harder, eat spicier, work longer \u2014 but this is exactly what aggravates Pitta further.</p><p>Favour sweet, bitter, and astringent tastes (these are cooling). Avoid sour, salty, and pungent foods \u2014 especially fermented foods, alcohol, and raw chilli.</p><p>The greatest gift Pitta can give itself is <strong>permission to stop</strong>. Learning to rest without guilt is central to Pitta healing.</p>\", \"psych\": \"<p>Pitta types make excellent designers, architects, engineers, scientists, presidents, and directors. As a leader, Pitta is without equal.</p><p>Pitta is governed by the <strong>solar plexus chakra (manipura)</strong> \u2014 the centre of personal power and will.</p><p>The central healing lesson for Pitta is <strong>surrender</strong>: learning that not everything needs to be solved, optimised, or controlled. Pitta has the greatest capacity for a sattvic mind \u2014 <em>free from the fetters of living, in harmony with the universe.</em></p>\", \"activities\": \"<p><strong>Ideal meal times (from book):</strong> Breakfast at 7 a.m., lunch at noon, snack at 3 p.m., dinner at 6 p.m.</p><p><strong>Exercise:</strong> Running, swimming, tennis, boating \u2014 but choose the cool of the day. Avoid exercising between 10 a.m. and 2 p.m.</p><p><strong>Evening sadhana:</strong> Evening meditations are enormously important. Tone down activities after 6 p.m. Visualisations of cool streams, white sands, green forests are good aids.</p>\", \"imbalances\": [\"Skin rashes, hives, or inflammatory breakouts\", \"Acid reflux, heartburn, or ulcers\", \"Loose stools or diarrhoea when stressed\", \"Excessive sweating or strong body odour\", \"Persistent irritability, sharp criticism, or anger\", \"Eye inflammation or light sensitivity\", \"Inflammatory joint conditions\", \"Excessive hunger or thirst\", \"Premature greying or thinning hair\"], \"exercise\": \"<p>Pitta benefits from <strong>moderately vigorous exercise that is non-competitive</strong>. Best activities: swimming (ideal \u2014 cooling and vigorous), cycling, yoga, moderate hiking.</p><p>Most important rule: <strong>exercise in the cool of the day</strong> \u2014 never between 10 a.m. and 2 p.m.</p>\", \"oil\": \"<p>The <strong>best oil for Pitta is coconut oil</strong> (cooling, soothing) or sunflower oil. The Pitta abhyanga should be gentle and cooling \u2014 performed with room-temperature oil (never hot).</p>\", \"routine_why\": \"<p>For Pitta, the challenge is not creating routine (Pitta already creates structure) but <strong>building rest, coolness, and moderation into the routine</strong>. Without deliberate cooling pauses, Pitta day becomes a continuous escalation of intensity.</p>\", \"routine_pressure\": \"<p>Your key pressure windows are <strong>10 a.m.\u20132 p.m.</strong> (when Pitta intelligence peaks but overextension is most likely) and <strong>10 p.m.\u20132 a.m.</strong> (the night Pitta second-wind spiral). Protect lunch as a proper break \u2014 not a working meal.</p>\", \"routine\": [{\"t\": \"6:00\u20136:30 a.m.\", \"n\": \"Rise early \u2014 before Pitta window begins\", \"d\": \"Waking before 6 a.m. gives Pitta a calm start. Morning meditation or 10 minutes of cooling pranayama sets a composed tone.\", \"pk\": false}, {\"t\": \"6:30\u20137:30 a.m.\", \"n\": \"Cooling morning ritual\", \"d\": \"Cooling tongue scraping. Abhyanga with coconut or sunflower oil \u2014 room temperature. Cool or lukewarm shower. Rose water or cooling herb tea (coriander, fennel, or mint).\", \"pk\": false}, {\"t\": \"7:30\u20138:00 a.m.\", \"n\": \"Light, cooling breakfast\", \"d\": \"Sweet ripe fruit, coconut oatmeal, or whole grain toast with ghee. Cooling mint or fennel tea. Avoid coffee or acidic fruits on an empty stomach.\", \"pk\": false}, {\"t\": \"10:00 a.m.\u20132:00 p.m.\", \"n\": \"Pitta midday pressure \u2014 peak fire\", \"d\": \"Your most productive window \u2014 but also most dangerous. Pitta brilliance peaks but so does the tendency to skip meals and overextend. Honour this window with a proper, unhurried lunch.\", \"pk\": true}, {\"t\": \"12:00\u20131:00 p.m.\", \"n\": \"Main meal \u2014 largest, most nourishing\", \"d\": \"Lunch is the most important meal for Pitta. Favour cooling, sweet, and slightly bitter foods. Sit down, eat slowly, rest briefly after.\", \"pk\": false}, {\"t\": \"5:30\u20136:30 p.m.\", \"n\": \"Evening exercise \u2014 in the cool\", \"d\": \"The ideal time for Pitta exercise. Swimming, cycling, yoga. Avoid intense competition or aggressive exercise at this time.\", \"pk\": false}, {\"t\": \"6:30\u20137:00 p.m.\", \"n\": \"Light, cooling dinner\", \"d\": \"Dinner should be the lightest meal \u2014 cooling, mild, and easy to digest. Avoid a heavy, late dinner which aggravates Pitta fire overnight.\", \"pk\": false}, {\"t\": \"9:30\u201310:00 p.m.\", \"n\": \"Firm bedtime \u2014 before Pitta night window\", \"d\": \"A cooling bedtime ritual: fennel tea, brief cooling oil massage on the soles of the feet and forehead. Must be asleep before 10 p.m.\", \"pk\": false}, {\"t\": \"10:00 p.m.\u20132:00 a.m.\", \"n\": \"Pitta night window \u2014 must be asleep\", \"d\": \"Pitta types feel a second burst of energy here and stay up working. This depletes adrenal function significantly. Being asleep before 10 p.m. is non-negotiable.\", \"pk\": true}], \"seasons\": {\"Spring\": \"Spring is comfortable for Pitta \u2014 mild and refreshing. Maintain cooling foods and avoid building excess fire.\", \"Summer\": \"Your most challenging season. External heat amplifies internal Pitta fire. Avoid spicy, fermented, sour foods entirely. Stay cool.\", \"Autumn\": \"More balanced for Pitta \u2014 you can gradually introduce slightly warmer foods. Maintain regular meals and cooling evening routines.\", \"Winter\": \"Generally good for Pitta. The cold naturally dampens Pitta fire. You can eat more warming foods, but continue to avoid excess spicy or acidic items.\"}, \"food_howto\": \"<p>For Pitta, the food chart is guided by one principle: <strong>cooling and calming</strong>. Sweet, bitter, and astringent tastes pacify Pitta. The tastes to minimise are sour, salty, and pungent (spicy).</p><p>Most important Pitta food rules: avoid sour and fermented foods (vinegar, alcohol, pickles, hard cheese), reduce raw chilli and excess salt, eat regular meals, and <strong>never skip lunch</strong>.</p>\", \"prompts\": [\"What should I avoid this summer?\", \"I feel angry and hot \u2014 what helps?\", \"Why do I get heartburn?\", \"Best cooling foods for me?\", \"How do I quieten my overactive mind?\"], \"foods\": {\"Vegetables\": {\"note\": \"Use fresh and seasonal vegetables.\", \"maj\": [\"Artichokes\", \"Arugula\", \"Asparagus\", \"Bell pepper\", \"Broccoli\", \"Brussels sprouts\", \"Cabbage\", \"Cauliflower\", \"Collards\", \"Cucumber\", \"Dandelion greens\", \"Endive\", \"Green beans\", \"Jerusalem artichoke\", \"Jicama\", \"Kale\", \"Karela\", \"Landcress\", \"Lettuce\", \"Okra\", \"Peas\", \"Potatoes (white)\", \"Sprouts\", \"Watercress\", \"Winter squash (acorn, buttercup, butternut, spaghetti)\"], \"min\": [\"Bamboo shoots\", \"Beets (cooked)\", \"Burdock root\", \"Carrots\", \"Celery\", \"Corn (fresh)\", \"Daikon radish\", \"Kohlrabi\", \"Leeks (cooked)\", \"Mustard greens\", \"Parsley\", \"Plantain\", \"Pumpkin\", \"Spinach\", \"Turnip greens\"], \"reg\": [\"Beet greens\", \"Eggplant\", \"Horseradish\", \"Hot chilli peppers\", \"Mushrooms\", \"Onion (raw)\", \"Radishes\", \"Swiss chard\", \"Taro root\", \"Tomatoes\", \"Turnips\"]}, \"Fruits\": {\"note\": \"Use fresh and seasonal fruits.\", \"maj\": [\"Apples\", \"Apricots\", \"Berries\", \"Coconut\", \"Dates\", \"Figs (fresh)\", \"Grapes\", \"Mango\", \"Melons\", \"Oranges (sweet)\", \"Pears\", \"Pineapple\", \"Plums\", \"Pomegranate\", \"Raisins\", \"Watermelon\"], \"min\": [\"Avocado\", \"Bananas\", \"Dried fruits (sweet)\", \"Kiwi\", \"Lemons\", \"Limes\", \"Strawberries (sweet)\", \"Tamarind\"], \"reg\": [\"Berries (sour)\", \"Grapefruit\", \"Papaya\", \"Peaches\", \"Persimmon\", \"Rhubarb\", \"Soursop\"]}, \"Grains (All Year)\": {\"note\": \"\", \"maj\": [\"Barley\", \"Basmati rice (brown or white)\", \"Brown rice (sweet)\", \"Oats (whole)\", \"Wheat\"], \"min\": [\"Brown rice (long or medium grain)\"], \"reg\": [\"Amaranth\", \"Buckwheat\", \"Corn\", \"Millet\", \"Quinoa\", \"Rye\"]}, \"Processed Grains (All Year)\": {\"note\": \"\", \"maj\": [], \"min\": [\"Barley cereals\", \"Bulgur\", \"Couscous\", \"Mochi\", \"Oats (rolled or steel-cut)\", \"Pasta (whole wheat)\", \"Udon noodles\", \"Unbleached white flour\", \"Whole wheat flour\"], \"reg\": []}, \"Legumes, Beans & Soybean Derivatives\": {\"note\": \"\", \"maj\": [\"Aduki beans\", \"Black beans\", \"Black-eyed peas\", \"Chickpeas\", \"Lentils (brown)\", \"Lima beans\", \"Mung dhal (split or whole)\", \"Muth beans\", \"Navy beans\", \"Pinto beans\", \"Soybeans\", \"Split peas (green or yellow)\"], \"min\": [\"Lentils (red)\", \"Tempeh\", \"Tofu (cooked)\", \"Urad dhal\"], \"reg\": [\"Toor dhal\"]}, \"Nuts & Seeds\": {\"note\": \"\", \"maj\": [], \"min\": [\"Coconut\", \"Poppy seeds\", \"Pumpkin seeds (roasted)\", \"Sunflower seeds (roasted)\"], \"reg\": [\"All nuts\", \"Sesame seeds\"]}, \"Dairy\": {\"note\": \"All dairy references refer to organic products.\", \"maj\": [\"Butter (unsalted)\", \"Cottage cheese\", \"Cow milk (certified raw)\"], \"min\": [\"Cheeses (mild or soft)\", \"Goat milk\", \"Ice cream (homemade)\", \"Yogurt (sweetened)\"], \"reg\": [\"Buttermilk\", \"Cheeses (hard)\", \"Dairy products (commercial or powdered)\", \"Sour cream\"]}, \"Oils & Fats\": {\"note\": \"\", \"maj\": [\"Canola\", \"Coconut\", \"Sunflower\"], \"min\": [\"Avocado\", \"Olive\", \"Safflower\", \"Walnut\"], \"reg\": [\"Almond\", \"Animal fats\", \"Corn\", \"Mustard\", \"Sesame (dark)\", \"Vegetable (mixed)\"]}, \"Sweeteners\": {\"note\": \"\", \"maj\": [\"Amasake (rice milk)\", \"Barley malt\", \"Brown rice syrup\", \"Brown sugar (unrefined)\", \"Dates\", \"Fruit juice concentrates\", \"Maple syrup\", \"Sucanat\", \"Sugarcane juice\"], \"min\": [\"Honey\", \"Molasses\"], \"reg\": [\"Sugar substitutes\", \"White sugar\"]}, \"Herbs, Spices & Flavourings\": {\"note\": \"\", \"maj\": [\"Cilantro\", \"Coriander (seeds and fresh)\", \"Cumin\", \"Curry leaves\", \"Dill leaves\", \"Fennel\", \"Mint\", \"Peppermint\", \"Saffron\", \"Spearmint\", \"Turmeric\", \"Wintergreen\"], \"min\": [\"Almond extract\", \"Basil (fresh)\", \"Black pepper\", \"Cardamom\", \"Cinnamon\", \"Cloves\", \"Curry powder\", \"Dill seed\", \"Garam masala\", \"Ginger\", \"Mace\", \"Nutmeg\", \"Orange peel\", \"Parsley\", \"Tamarind\", \"Vanilla\"], \"reg\": [\"Anise\", \"Asafoetida\", \"Basil (dried)\", \"Bay leaf\", \"Cayenne\", \"Fenugreek\", \"Garlic\", \"Horseradish\", \"Mustard seeds\", \"Onion (raw)\", \"Oregano\", \"Paprika\", \"Rosemary\", \"Sage\", \"Thyme\"]}, \"Condiments\": {\"note\": \"\", \"maj\": [\"Chutney (coconut or mango)\", \"Cilantro\", \"Coconut grated or roasted\", \"Coconut milk\", \"Daikon grated\", \"Mint leaves\", \"Rose water\"], \"min\": [\"Black pepper\", \"Gomasio (mild)\", \"Mirin\", \"Olives (black)\", \"Orange peel\", \"Pickle (sweet ginger)\", \"Rock salt\", \"Sea salt\", \"Tamari\", \"Vinegar (brown rice or mild herbal)\", \"Yogurt (sweetened)\"], \"reg\": [\"Chilli peppers (hot)\", \"Garlic\", \"Ketchup\", \"Mayonnaise (commercial)\", \"Miso\", \"Mustard (commercial)\", \"Pickles (sour)\", \"Preservatives\", \"Salt (iodized)\", \"Soy sauce\"]}, \"Seaweeds\": {\"note\": \"Use seaweeds sparingly. Soak and rinse before use.\", \"maj\": [], \"min\": [\"Agar-agar\", \"Arame\", \"Dulse\", \"Hijiki\", \"Kelp\", \"Kombu\", \"Seaware\", \"Wakame\"], \"reg\": []}, \"Brews & Beverages\": {\"note\": \"\", \"maj\": [\"Aloe vera juice or drinks\", \"Amasake (rice milk)\", \"Apple juice\", \"Apricot juice\", \"Berry juice (sweet)\", \"Carob drinks\", \"Coconut milk\", \"Date shake\", \"Grape juice\", \"Mango juice\", \"Peach juice\", \"Pear juice\"], \"min\": [\"Almond milk\", \"Carrot-vegetable juice\", \"Lassi (sweet yogurt drink)\", \"Orange juice\", \"Soy milk (spiced)\"], \"reg\": [\"Caffeinated drinks\", \"Carbonated drinks\", \"Cranberry juice\", \"Grapefruit juice\", \"Papaya juice\", \"Sour fruit juice\", \"Tomato juice\"]}, \"Teas\": {\"note\": \"Do not use chamomile if allergic to ragweed.\", \"maj\": [\"Bancha (twig)\", \"Barley (grain tea)\", \"Chamomile\", \"Chrysanthemum\", \"Comfrey\", \"Dandelion\", \"Elder flowers\", \"Fennel\", \"Hops\", \"Jasmine\", \"Lavender\", \"Lemon balm\", \"Lotus\", \"Marshmallow\", \"Passionflower\", \"Peppermint\", \"Raspberry leaves\", \"Rose flower\", \"Saffron\", \"Spearmint\", \"Violet\"], \"min\": [\"Alfalfa\", \"Borage\", \"Burdock\", \"Cardamom\", \"Cinnamon\", \"Ginseng\", \"Hibiscus\", \"Rosehips\", \"Strawberry\"], \"reg\": [\"Ajwan\", \"Cloves\", \"Eucalyptus\", \"Ginger (dried or fresh)\", \"Hyssop\", \"Pennyroyal\", \"Sage\", \"Sassafras\"]}}, \"meals\": {\"Spring\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 7\u20138 a.m.\", \"ti\": \"Wheat flakes cereal with milk\", \"it\": \"Wheat flakes cereal with milk \u00b7 or granola in Warm Spiced Soy Milk \u00b7 1 cup orange peel tea \u00b7 yogurt with maple syrup\", \"nt\": \"\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 12\u20131 p.m.\", \"ti\": \"Steamed Artichokes with Couscous\", \"it\": \"Steamed Artichokes with Couscous and Carrots \u00b7 Sweet fresh fruits in season \u00b7 1 glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 3\u20134 p.m.\", \"ti\": \"Peppermint tea\", \"it\": \"1 cup peppermint tea \u00b7 Ricotta cheese and fruit dessert\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Barley and Mung Kichadi\", \"it\": \"Barley and Mung Kichadi with Mint Chutney \u00b7 Steamed leafy greens \u00b7 Raspberry Tart \u00b7 1 glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 8\u20138:30 p.m.\", \"ti\": \"Warm Saffron Milk\", \"it\": \"1 cup Warm Saffron Milk or comfrey tea brewed in milk and water\", \"nt\": \"\"}], \"Summer\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 7\u20138 a.m.\", \"ti\": \"Puffed oats with Warm Saffron Milk\", \"it\": \"Puffed oats cereal with Warm Saffron Milk \u00b7 half cup aloe vera drink\", \"nt\": \"Summer is your most challenging season. Avoid all spicy, fermented, sour foods.\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 12\u20131 p.m.\", \"ti\": \"Carrot and Cucumber Aspic\", \"it\": \"Carrot and Cucumber Aspic \u00b7 Sprouted wheat berry bread \u00b7 1 glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 3\u20134 p.m.\", \"ti\": \"Cool orange peel tea\", \"it\": \"1 glass cool orange peel tea \u00b7 Grapes and tangerine\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Tofu Tempura\", \"it\": \"Tofu Tempura \u00b7 Boiled buttercup squash with daikon radish \u00b7 Radicchio and cucumber salad\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 8\u20138:30 p.m.\", \"ti\": \"Fennel tea\", \"it\": \"1 cup fennel tea\", \"nt\": \"\"}], \"Autumn\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 7\u20138 a.m.\", \"ti\": \"Wheat Berries and Cloves\", \"it\": \"Wheat Berries and Cloves with Dry Coconut Chutney \u00b7 1 cup Morning Booster\", \"nt\": \"\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 12\u20131 p.m.\", \"ti\": \"Bulgur and Peas\", \"it\": \"Bulgur and Peas \u00b7 Cauliflower and endive salad \u00b7 1 cup barley tea\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 3\u20134 p.m.\", \"ti\": \"Cardamom, Coriander and Fennel Tea\", \"it\": \"1 cup Cardamom, Coriander, and Fennel Tea \u00b7 Sweet berries with cream\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Stuffed Mushrooms with Brown Gravy\", \"it\": \"Stuffed Mushrooms with Brown Gravy \u00b7 White basmati and wild rice\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 8\u20138:30 p.m.\", \"ti\": \"Apple cider with apple pulp\", \"it\": \"1 glass apple cider mixed with fresh apple pulp\", \"nt\": \"\"}], \"Winter\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 7\u20138 a.m.\", \"ti\": \"Soft Rice with Mint Chutney\", \"it\": \"Soft Rice and Mint Chutney \u00b7 1 glass Energy Shake \u00b7 or Cream of Wheat Porridge\", \"nt\": \"Winter is generally good for Pitta \u2014 the cold naturally dampens Pitta fire.\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 12\u20131 p.m.\", \"ti\": \"Karhi (Yogurt Soup) with Chapati\", \"it\": \"Karhi (Yogurt Soup) with Chapati \u00b7 Fresh plums \u00b7 1 glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 3\u20134 p.m.\", \"ti\": \"Lavender tea\", \"it\": \"1 cup lavender tea \u00b7 Vanilla cookies\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Coconut Rice\", \"it\": \"Coconut Rice \u00b7 Karikai (Squash Curry) \u00b7 Barley and Mung Kichadi \u00b7 Amasake Payasam\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 8\u20138:30 p.m.\", \"ti\": \"Rose flower tea in milk\", \"it\": \"1 cup rose flower tea steeped in milk \u00b7 or Warm Sandalwood Milk Brew\", \"nt\": \"\"}]}}, \"kapha\": {\"name\": \"Kapha\", \"emoji\": \"\ud83c\udf3f\", \"col\": [\"#3A7050\", \"#1A4A28\"], \"sym\": \"K\", \"tagline\": \"\\\"Solid as a rock, cool as a glimmering stream in the white moonlight \u2014 such is the essence of Kapha.\\\" \u2014 Maya Tiwari\", \"summary\": \"Kapha is composed of Water and Earth \u2014 the force of cohesion governing stability, lubrication, and endurance. When balanced: calm, loving, strong, and steady. When out of balance: lethargy, congestion, and emotional stagnation.\", \"elements\": \"<p>Kapha is composed of <strong>Water (Apas)</strong> and <strong>Earth (Prithvi)</strong> \u2014 the two heaviest, most stable elements. Water provides cohesion and lubrication. Earth provides structure, density, and groundedness.</p><p>Kapha governs the <strong>lungs, chest, throat, stomach, sinuses, nose, and lymphatic system</strong>. Its primary seat is the lungs and chest.</p><p>Kapha qualities: <em>heavy, slow, cool, oily, smooth, dense, soft, and stable</em>. These accumulate when you eat heavy or cold foods, remain sedentary, sleep excessively, or resist change.</p>\", \"traits\": [{\"l\": \"Body Type\", \"v\": \"<strong>Strong, compact, heavy</strong> \u2014 wide frame, big thighs/buttocks/chest\"}, {\"l\": \"Sleep\", \"v\": \"<strong>8\u201312 hours nightly, on stomach or fetal position</strong> \u2014 difficult to wake, loves sleeping in\"}, {\"l\": \"Appetite\", \"v\": \"<strong>Slow, steady, light</strong> \u2014 can skip breakfast easily; little morning hunger\"}, {\"l\": \"Mind\", \"v\": \"<strong>Calm, methodical, patient, excellent memory</strong> \u2014 good endurance, slow but thorough\"}, {\"l\": \"Under Stress\", \"v\": \"<strong>Overeats, oversleeps, becomes greedy and stubborn</strong> \u2014 may become anorexic in extreme cases\"}, {\"l\": \"Natural Gifts\", \"v\": \"<strong>Endurance, loyalty, compassion, nurturing</strong> \u2014 natural healers, teachers, and caretakers\"}], \"pressure\": \"<p>Kapha key pressure window: <strong>6\u201310 a.m.</strong> \u2014 the most important window in the Kapha day. Maya Tiwari writes: <em>If Kapha types remain in bed after 6:00 a.m., they become trapped in Kapha-time and sabotage all hopes of being properly motivated for the day.</em></p><p>The evening Kapha window (6\u201310 p.m.) is when Kapha pull toward comfort is strongest.</p><p><strong>Late winter/early spring is your most challenging season</strong> \u2014 cold, damp qualities directly mirror Kapha qualities.</p>\", \"pressure_cells\": [{\"l\": \"Peak Daily Hours\", \"v\": \"6\u201310 a.m. \u00b7 6\u201310 p.m.\"}, {\"l\": \"Heightened Season\", \"v\": \"Late winter/Spring (mid-Nov to mid-March)\"}, {\"l\": \"Vulnerable Life Stage\", \"v\": \"Childhood (birth\u201314 years)\"}, {\"l\": \"Aggravated By\", \"v\": \"Excess sleep, heavy/sweet/cold food, inactivity, cold/damp weather\"}], \"nurture\": \"<p>Kapha is pacified by its opposites: <strong>lightness, dryness, warmth, stimulation, and movement</strong>. This is counterintuitive for Kapha types who feel most comfortable in exactly the opposite.</p><p>Choose dry-roasted, grilled, and baked cooking over stewing or frying. Use generous amounts of stimulating spices. <strong>Honey is the one sweet that benefits Kapha</strong> \u2014 but never cook with honey.</p><p>The primary medicine is <strong>vigorous daily movement</strong>. Exercise is not optional for Kapha health.</p>\", \"psych\": \"<p>Kapha types are natural teachers and parents. They excel as healers and chefs. They are great task force workers, accountants, technicians, and production facilitators.</p><p>Kapha is governed by the <strong>svadhisthana (genital) and muladhara (root) chakras</strong> \u2014 water and earth elements.</p><p>The central Kapha healing lesson is <strong>letting go</strong>: releasing attachment, embracing change, and trusting that movement is healing. The greatest sadhana for Kapha is to generously detach from unnecessary hoarding.</p>\", \"activities\": \"<p><strong>Ideal meal times (from book):</strong> Breakfast 8\u20139 a.m. (or skip), lunch at 1 p.m., snack at 3 p.m., dinner at 6 p.m.</p><p><strong>Exercise:</strong> Gardening, sports, spring and fall cleaning, redecorating \u2014 activities with immediate visible results. Formalized gym programs do NOT work for Kapha. Kitchen work, hiking, biking are ideal.</p><p><strong>Most harmonious day:</strong> Begins with an early morning shower, meditation, and yoga or physical workout. Main repast is a large healthy lunch followed by a brief walk.</p>\", \"imbalances\": [\"Weight gain without significant dietary change\", \"Excessive morning grogginess or difficulty waking\", \"Persistent mucus, congestion, or sinus problems\", \"Fluid retention or oedema\", \"Depression, withdrawal, or emotional heaviness\", \"Excessive sleeping or difficulty staying awake\", \"Sluggish digestion or slow metabolism\", \"Attachment, possessiveness, or resistance to change\"], \"exercise\": \"<p>Kapha needs <strong>vigorous, purposeful activity with immediate visible results</strong>. Gardening, sports, spring/fall cleaning, hiking, and biking are ideal.</p><p>Kapha intensely resists the very activity they need most. If you do not want to exercise, that is precisely when you need it most. Exercise during the morning Kapha window (6\u201310 a.m.) transforms the entire Kapha day.</p>\", \"oil\": \"<p>The <strong>best oil for Kapha is mustard oil</strong> (warming, stimulating) or sunflower oil. The Kapha abhyanga should be vigorous \u2014 ideally preceded by a dry-brush scrub (garshana) with a rough cloth before bathing.</p><p>Add warming essential oils: eucalyptus, camphor, or rosemary. The vigorous morning garshana followed by a warm shower is an extraordinarily effective Kapha morning practice.</p>\", \"routine_why\": \"<p>Kapha greatest medicine is <strong>deliberate stimulation and movement</strong>. Left to its own devices, Kapha gravitates toward comfortable inertia. Rising firmly before 6 a.m. defeats the morning Kapha window. An excellent sadhana: maintain rest schedule of no more than 7 hours nightly.</p>\", \"routine_pressure\": \"<p>Your key windows are <strong>6\u201310 a.m.</strong> (must be active here \u2014 this determines the quality of your entire day) and <strong>6\u201310 p.m.</strong> (when Kapha wants to eat heavily and settle in).</p>\", \"routine\": [{\"t\": \"5:30\u20136:00 a.m.\", \"n\": \"Rise firmly \u2014 before Kapha time begins\", \"d\": \"Rising before 6 a.m. is the single most transformative Kapha practice. Set a firm alarm. Do not renegotiate. Entering the day before 6 a.m. determines everything that follows.\", \"pk\": false}, {\"t\": \"6:00\u20137:30 a.m.\", \"n\": \"Morning Kapha window \u2014 vigorous activity\", \"d\": \"Most critical practice in the entire Kapha day. Vigorous yoga, running, cycling, aerobics, or energetic activity for 45\u201360 minutes. This single practice changes everything.\", \"pk\": true}, {\"t\": \"7:30\u20138:00 a.m.\", \"n\": \"Stimulating self-care\", \"d\": \"Vigorous dry-brush scrub (garshana) with rough cloth before bathing. Warm stimulating shower. Warming morning tea \u2014 ginger, black pepper, or tulsi.\", \"pk\": false}, {\"t\": \"8:00\u20139:00 a.m.\", \"n\": \"Light or skip breakfast\", \"d\": \"Only eat if genuinely hungry. If eating, choose very light grains with stimulating spices \u2014 millet, rye, or barley with ginger and black pepper.\", \"pk\": false}, {\"t\": \"12:00\u20131:00 p.m.\", \"n\": \"Main meal \u2014 well-spiced, stimulating\", \"d\": \"The largest meal. Favour well-spiced grains and legumes with pungent, bitter, and astringent spices. Brief vigorous walk for 10\u201315 minutes after eating.\", \"pk\": false}, {\"t\": \"2:00\u20136:00 p.m.\", \"n\": \"Active afternoon \u2014 absolutely no napping\", \"d\": \"Stay active: meetings, exercise, outdoor activities, physical tasks. No afternoon napping \u2014 it undoes all the morning progress.\", \"pk\": false}, {\"t\": \"6:00\u20137:00 p.m.\", \"n\": \"Light, early dinner \u2014 before 7 p.m.\", \"d\": \"Simple, light, well-spiced dinner. Kapha should ideally not eat after 7 p.m. Avoid heavy, sweet, or oily foods at dinner entirely.\", \"pk\": false}, {\"t\": \"6:00\u201310:00 p.m.\", \"n\": \"Evening Kapha window \u2014 stay engaged\", \"d\": \"Kapha wants to go to the sofa and the refrigerator. Stay active: evening walk, creative activities, social connection. Avoid heavy television or comfort eating.\", \"pk\": true}, {\"t\": \"7:30 p.m.\", \"n\": \"Warming herbal brew\", \"d\": \"Ginger, tulsi, or warming spiced tea. Strictly avoid dairy in the evening \u2014 it increases Kapha congestion and mucus overnight.\", \"pk\": false}, {\"t\": \"9:30\u201310:00 p.m.\", \"n\": \"Firm bedtime \u2014 7 hours maximum\", \"d\": \"Retire at 10 p.m. An excellent Kapha sadhana: aim for no more than 7 hours of sleep nightly. Quality over quantity.\", \"pk\": false}], \"seasons\": {\"Spring\": \"Your most challenging season. Cold, damp, heavy qualities directly aggravate Kapha. A dietary spring cleanse, vigorous daily exercise, and reduced dairy are essential.\", \"Summer\": \"Your easiest season \u2014 warmth and lightness counterbalance Kapha. Still maintain vigorous daily exercise and avoid heavy or sweet foods.\", \"Autumn\": \"Moderate for Kapha. Continue vigorous morning exercise and light eating.\", \"Winter\": \"Winter calls for maximum daily exercise and minimum heavy foods. Cold weather tempts Kapha toward comfort food and rest \u2014 resist this deliberately.\"}, \"food_howto\": \"<p>For Kapha, the most important principle is <strong>light, dry, and stimulating</strong>. Dry-roasting, grilling, and baking are better than stewing or frying. Use generous amounts of stimulating spices at every meal.</p><p><strong>Honey is the only sweetener that helps Kapha</strong> \u2014 but never cook with it (becomes toxic when heated). The regressive list for Kapha is particularly important: dairy, sweet fruits, nuts, and heavy sweet grains directly increase Kapha heavy, moist qualities.</p>\", \"prompts\": [\"How do I motivate myself to exercise?\", \"I feel heavy and slow \u2014 what helps?\", \"Best spring cleanse for Kapha?\", \"What foods give me energy?\", \"How do I lose Kapha weight?\"], \"foods\": {\"Vegetables\": {\"note\": \"Use fresh and seasonal vegetables.\", \"maj\": [\"Arugula\", \"Asparagus\", \"Beets\", \"Bell pepper\", \"Bok choy\", \"Broccoli\", \"Brussels sprouts\", \"Burdock root\", \"Cabbage\", \"Carrots\", \"Cauliflower\", \"Celery\", \"Chilli peppers (hot)\", \"Collards\", \"Corn (fresh)\", \"Daikon\", \"Eggplant\", \"Endive\", \"Green beans\", \"Jerusalem artichoke\", \"Jicama\", \"Kale\", \"Karela\", \"Landcress\", \"Leeks\", \"Mustard greens\", \"Okra\", \"Onion\", \"Parsley\", \"Peas\", \"Spinach\", \"Sprouts\", \"Turnips\", \"Turnip greens\", \"Watercress\"], \"min\": [\"Artichoke\", \"Beet greens\", \"Cassava\", \"Cucumber\", \"Gourd squash\", \"Lettuce\", \"Parsnips\", \"Plantain\"], \"reg\": [\"Mushrooms\", \"Pumpkin\", \"Sweet potatoes\", \"Taro root\", \"Tomatoes\", \"Winter squash (buttercup, butternut, acorn)\"]}, \"Fruits\": {\"note\": \"Use seasonal fruits.\", \"maj\": [\"Apples\", \"Apricots\", \"Berries\", \"Cherries\", \"Figs (dried)\", \"Peaches\", \"Pears\", \"Persimmon\", \"Pomegranate\", \"Quince\", \"Raisins\"], \"min\": [\"Grapes\", \"Kiwi\", \"Lemons\", \"Limes\", \"Mango\", \"Oranges\", \"Strawberries\", \"Tangerine\", \"Tamarind\"], \"reg\": [\"Avocado\", \"Bananas\", \"Coconut\", \"Dates\", \"Figs (fresh)\", \"Grapefruit\", \"Melons\", \"Papaya\", \"Pineapple\", \"Plums\", \"Watermelon\"]}, \"Grains (All Year)\": {\"note\": \"\", \"maj\": [\"Barley\", \"Buckwheat\", \"Corn\", \"Millet\", \"Rye\"], \"min\": [\"Amaranth\", \"Basmati rice (brown or white)\", \"Brown rice\", \"Oats (whole cooked)\", \"Quinoa\", \"Rice flour\", \"Wheat\"], \"reg\": []}, \"Processed Grains (All Year)\": {\"note\": \"\", \"maj\": [], \"min\": [\"Barley cereals\", \"Barley flour\", \"Buckwheat flour\", \"Corn grits\", \"Cornmeal\", \"Millet cereals\", \"Millet flour\", \"Rye cereals\", \"Rye flour\", \"Soba noodles\", \"Udon noodles\"], \"reg\": []}, \"Legumes, Beans & Soybean Derivatives\": {\"note\": \"\", \"maj\": [\"Aduki beans\", \"Black beans\", \"Chickpeas\", \"Lentils (red)\", \"Lima beans\", \"Muth beans\", \"Pinto beans\", \"Split peas (green or yellow)\"], \"min\": [\"Black-eyed peas\", \"Mung dhal (split or whole)\", \"Tofu (cooked)\", \"Toor dhal\", \"Urad dhal\", \"White beans\"], \"reg\": [\"Kidney beans\", \"Lentils (brown)\", \"Soybeans\", \"Tempeh\"]}, \"Nuts & Seeds\": {\"note\": \"\", \"maj\": [], \"min\": [\"Coconut\", \"Poppy seeds\", \"Pumpkin seeds (roasted)\", \"Sesame seeds\", \"Sunflower seeds (roasted)\"], \"reg\": [\"All nuts\"]}, \"Dairy\": {\"note\": \"No Major dairy category for Kapha. All dairy should be used sparingly.\", \"maj\": [], \"min\": [\"Ghee\", \"Goat milk\", \"Yogurt drinks (spiced)\"], \"reg\": [\"Butter\", \"Buttermilk\", \"Cheese\", \"Cow milk (certified raw)\", \"Dairy products (commercial)\", \"Ice cream\", \"Sour cream\", \"Yogurt\"]}, \"Oils & Fats\": {\"note\": \"No Major oils for Kapha. All are Minor or Regressive.\", \"maj\": [], \"min\": [\"Almond\", \"Canola\", \"Corn\", \"Mustard\", \"Safflower\"], \"reg\": [\"Apricot\", \"Avocado\", \"Coconut\", \"Olive\", \"Sesame (dark or light)\", \"Soy\", \"Sunflower\", \"Walnut\"]}, \"Sweeteners\": {\"note\": \"Honey is the ONLY Major sweetener for Kapha. Never cook with honey \u2014 becomes toxic when heated.\", \"maj\": [\"Honey (raw and uncooked)\"], \"min\": [\"Amasake (rice milk)\", \"Barley malt\", \"Brown rice syrup\", \"Dates\", \"Dried fruits\", \"Fruit juice concentrates\", \"Maple syrup\"], \"reg\": [\"Brown sugar (unrefined)\", \"Honey (cooked)\", \"Molasses\", \"Sucanat\", \"Sugarcane juice\", \"Sugar substitutes\", \"White sugar\"]}, \"Herbs, Spices & Flavourings\": {\"note\": \"\", \"maj\": [\"Ajwan\", \"Allspice\", \"Anise\", \"Asafoetida\", \"Basil\", \"Bay leaf\", \"Black pepper\", \"Caraway\", \"Cardamom\", \"Cayenne\", \"Cinnamon\", \"Cloves\", \"Coriander\", \"Cumin\", \"Curry leaves\", \"Curry powder\", \"Dill\", \"Eucalyptus\", \"Garam masala\", \"Garlic\", \"Ginger (dried)\", \"Horseradish\", \"Hot peppers\", \"Mustard seeds\", \"Nutmeg\", \"Onion\", \"Orange peel\", \"Oregano\", \"Paprika\", \"Parsley\", \"Peppermint\", \"Rosemary\", \"Saffron\", \"Sage\", \"Spearmint\", \"Thyme\", \"Turmeric\"], \"min\": [\"Fennel\", \"Fenugreek\", \"Ginger (fresh)\", \"Mace\", \"Mint\", \"Tamarind\", \"Vanilla\", \"Wintergreen\"], \"reg\": [\"Mango powder\"]}, \"Condiments\": {\"note\": \"\", \"maj\": [], \"min\": [\"Black pepper\", \"Chilli pepper\", \"Cilantro\", \"Daikon grated\", \"Garlic\", \"Horseradish\", \"Lime juice\", \"Mint leaves\", \"Mustard (non-commercial)\", \"Rock salt\", \"Sea salt\", \"Sprouts\", \"Vinegar (brown rice or herbal)\"], \"reg\": [\"Coconut milk\", \"Gomasio\", \"Miso\", \"Olives\", \"Salt (iodized)\", \"Tamari\", \"Vinegar (commercial)\", \"Yogurt\"]}, \"Seaweeds\": {\"note\": \"All seaweeds are highly salted \u2014 use sparingly. Rinse and cook thoroughly.\", \"maj\": [], \"min\": [\"Agar-agar\", \"Arame\", \"Dulse\", \"Hijiki\", \"Kelp\", \"Kombu\", \"Seaware\", \"Wakame\"], \"reg\": []}, \"Brews & Beverages\": {\"note\": \"Fruit juices should be diluted with water for Kapha.\", \"maj\": [\"Aloe vera juice\", \"Amasake\", \"Apple juice\", \"Apricot juice\", \"Berry juice\", \"Carob drinks\", \"Carrot juice\", \"Cherry juice\", \"Cranberry juice\", \"Mixed vegetable juice\", \"Pear juice\", \"Pineapple juice\", \"Pomegranate juice\", \"Prune juice\", \"Soy milk\"], \"min\": [\"Almond milk\", \"Caffeinated drinks\", \"Grape juice\", \"Mango juice\", \"Vegetable broth (unsalted)\"], \"reg\": [\"Banana shake\", \"Carbonated drinks\", \"Chocolate drinks\", \"Cold drinks\", \"Grapefruit juice\", \"Lemonade\", \"Orange juice\", \"Papaya juice\", \"Tomato juice\"]}, \"Teas\": {\"note\": \"Do not use chamomile if allergic to ragweed.\", \"maj\": [\"Bancha (twig)\", \"Barley\", \"Blackberry\", \"Borage\", \"Burdock\", \"Chamomile\", \"Chicory\", \"Chrysanthemum\", \"Dandelion\", \"Elder flowers\", \"Fennel\", \"Hibiscus\", \"Hops\", \"Jasmine\", \"Lavender\", \"Lemon balm\", \"Lemon grass\", \"Nettle\", \"Passionflower\", \"Peppermint\", \"Raspberry leaves\", \"Red clover\", \"Rose flower\", \"Saffron\", \"Spearmint\", \"Strawberry\", \"Violet\", \"Wintergreen\", \"Yarrow\"], \"min\": [\"Cardamom\", \"Cinnamon\", \"Cloves\", \"Comfrey\", \"Eucalyptus\", \"Ginger\", \"Ginseng\", \"Lotus\", \"Sarsaparilla\"], \"reg\": [\"Rosehips\", \"Sassafras\"]}}, \"meals\": {\"Spring\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 8\u20139 a.m.\", \"ti\": \"Puffed millet in warm apple juice (or skip)\", \"it\": \"Puffed millet cereal in warm apple juice with dash of cinnamon \u00b7 or Roasted Breakfast Grain with Mint Masala \u00b7 1 cup Warm Spiced Soy Milk\", \"nt\": \"Spring is your peak season. Eat very lightly \u2014 a dietary spring cleanse is ideal.\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 1\u20132 p.m.\", \"ti\": \"Steamed vegetables with Basil Dressing\", \"it\": \"Steamed vegetables (Brussels sprouts, leafy greens, carrots, daikon) with Basil Dressing \u00b7 Millet and Corn \u00b7 half glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 4\u20134:30 p.m.\", \"ti\": \"Barley and cardamom tea\", \"it\": \"1 cup barley and cardamom tea \u00b7 Dried fruits\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Stuffed Mushrooms with Rye Bread Crumbs\", \"it\": \"Stuffed Mushrooms with Rye Bread Crumbs \u00b7 Wild rice \u00b7 Sauteed Red Cabbage \u00b7 Clay Pot Baked Apples\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 7\u20137:30 p.m.\", \"ti\": \"Warm apple cider with fresh mint\", \"it\": \"1 cup warm apple cider with fresh mint leaves \u00b7 or cardamom and coriander tea\", \"nt\": \"Avoid all dairy in the evening \u2014 it increases Kapha congestion overnight.\"}], \"Summer\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 8\u20139 a.m.\", \"ti\": \"Puffed millet with warm goat milk (or skip)\", \"it\": \"Puffed millet cereal with warm goat milk and dash of cardamom \u00b7 or corn flakes and pears in warm soy milk \u00b7 half glass spring water with pinch of ginger\", \"nt\": \"Summer is your easiest season. Stay very active and eat lightly.\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 1\u20132 p.m.\", \"ti\": \"Buckwheat and Pea Salad\", \"it\": \"Buckwheat and Pea Salad \u00b7 Barley, Onion, and Carrot Salad with Orange Fennel Dressing \u00b7 1 glass spring water\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 4\u20134:30 p.m.\", \"ti\": \"Mango and lime juice\", \"it\": \"1 glass mango and lime juice \u00b7 Rice cakes\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Lemon Broccoli Tofu\", \"it\": \"Lemon Broccoli Tofu \u00b7 Millet and Snow Pea Salad \u00b7 Lima Bean and Cauliflower Soup \u00b7 Steamed watercress\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 7\u20137:30 p.m.\", \"ti\": \"Cool rose flower tea\", \"it\": \"1 cup cooled rose flower tea \u00b7 or chrysanthemum and fennel tea brewed in soy milk with touch of honey\", \"nt\": \"\"}], \"Autumn\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 8\u20139 a.m.\", \"ti\": \"Sloppy Joe with rye crisp (or skip)\", \"it\": \"Sloppy Joe (scrambled tofu) with rye crisp \u00b7 or oat bran muffin \u00b7 1 cup dandelion tea\", \"nt\": \"\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 1\u20132 p.m.\", \"ti\": \"Millet Nori Roll\", \"it\": \"Millet Nori Roll \u00b7 Steamed mixed vegetables (string beans, carrots, mustard greens) \u00b7 half glass apple and cranberry juice\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 4\u20134:30 p.m.\", \"ti\": \"Spice Tea\", \"it\": \"1 cup Warm Spice Tea \u00b7 Roasted pumpkin seeds\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Aduki and Shallot Dhal\", \"it\": \"Aduki and Shallot Dhal \u00b7 Millet and Corn \u00b7 Arugula Salad \u00b7 half cup raspberry gel\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 7\u20137:30 p.m.\", \"ti\": \"Eucalyptus tea with saffron\", \"it\": \"1 cup eucalyptus tea with a few saffron strands\", \"nt\": \"\"}], \"Winter\": [{\"ico\": \"\ud83c\udf05\", \"tm\": \"Breakfast \u00b7 8\u20139 a.m.\", \"ti\": \"Soft Millet and Carrots (after vigorous exercise)\", \"it\": \"Soft Millet and Carrots or Split Pea Dhal with a Chapati \u00b7 1 cup Hot Milk Tea (Chai) \u00b7 Vigorous exercise must come first\", \"nt\": \"Winter calls for maximum daily exercise and minimum heavy foods.\"}, {\"ico\": \"\u2600\ufe0f\", \"tm\": \"Lunch \u00b7 1\u20132 p.m.\", \"ti\": \"Lima Bean Soup\", \"it\": \"Lima Bean Soup \u00b7 Wheat crisp \u00b7 Sauteed collard greens and watercress \u00b7 Quinoa and Carrots\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf75\", \"tm\": \"Tea \u00b7 4\u20134:30 p.m.\", \"ti\": \"Peppermint tea\", \"it\": \"1 cup peppermint tea \u00b7 Cooked fruits of choice\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf19\", \"tm\": \"Dinner \u00b7 6\u20137 p.m.\", \"ti\": \"Mixed Vegetable Sambar\", \"it\": \"Mixed Vegetable Sambar \u00b7 Barley and Whole Mung Beans \u00b7 Dried Masala Okra \u00b7 Leek and Potato Soup with rye croutons\", \"nt\": \"\"}, {\"ico\": \"\ud83c\udf3f\", \"tm\": \"Evening Brew \u00b7 7\u20137:30 p.m.\", \"ti\": \"Blackberry tea\", \"it\": \"1 cup blackberry tea \u00b7 or barley tea\", \"nt\": \"\"}]}}}");
+
+const LEARN = [
+{ico:'🌱',t:'What is Āyurveda?',s:'5,000 years of life science — Introduction & Chapter 1',b:`
+<p><strong>Āyurveda</strong> (ah-yur-VAY-da) means "the knowledge of life" in Sanskrit — Āyur meaning life, Veda meaning knowledge or science. It is one of the world's oldest and most complete systems of natural medicine, originating in India over 5,000 years ago.</p>
+<p>Maya Tiwari writes: <em>"The purpose of Āyurveda is to sustain the healthy person and heal the diseased one, through the conscious maintenance of the cosmic rhythms that live within every human being."</em></p>
+<p>Unlike conventional medicine which primarily treats disease, Āyurveda is a science of <strong>living well</strong>. It holds that every human being is a microcosm of the universe. The same elements composing the stars, seasons, and rivers also compose you. When your inner rhythms fall out of sync with nature's outer rhythms, disease arises. When you are in harmony with nature's rhythms, health naturally follows.</p>
+<p>The cosmos and the human body are <strong>variants of the same energy principle</strong>. Air exists in the space of the universe just as prana exists within the spaces of the body. The waters of the universe are contained by the earth, as our fluids are held by the solid structure of our bodies.</p>`},
+{ico:'🔬',t:'The Three Doshas',s:'Chapter 2 — Vata, Pitta, and Kapha',b:`
+<p>Āyurveda identifies <strong>three fundamental biological forces</strong> (doshas) that govern all functions of the body and mind. Every human being is a unique blend of all three, though one or two typically predominate.</p>
+<p><strong>Vata (Air + Space)</strong> — the force of movement. Governs all motion: breathing, nerve impulses, blood circulation, digestion, and the movements of thought. Vata types are quick, creative, and sensitive. Imbalanced Vata produces anxiety, dryness, insomnia, and irregularity. <em>60% of all diseases are caused by Vata derangement.</em></p>
+<p><strong>Pitta (Fire + Water)</strong> — the force of transformation. Governs all digestion and metabolism: processing of food, experience, and information. Pitta types are sharp, driven, and precise. Imbalanced Pitta produces inflammation, anger, acid, and perfectionism. <em>30% of diseases are caused by Pitta derangement.</em></p>
+<p><strong>Kapha (Water + Earth)</strong> — the force of cohesion. Governs all structure and lubrication: building of tissues, lubrication of joints, and emotional stability. Kapha types are strong, calm, and enduring. Imbalanced Kapha produces lethargy, weight gain, congestion, and emotional stagnation.</p>
+<h4>The Five Airs of Vata</h4>
+<p><strong>Prana</strong> (heart, brain, chest) — the life breath, gives life power to the body. <strong>Udana</strong> (throat) — the time clock, gives vocal power and preserves natural forces. <strong>Samana</strong> (intestinal tract) — fans the fires of digestion. <strong>Apana</strong> (colon, pelvic region) — the most dominant air, expels feces, urine, semen; primary Vata location. <strong>Vyana</strong> (throughout body) — the circulatory flow, transports nutritive juices and blood.</p>
+<h4>The Five Fires of Pitta</h4>
+<p><strong>Pachaka</strong> (stomach/small intestine) — digestive/dissolvent action. <strong>Ranjaka</strong> (liver/spleen/stomach) — controls blood formation. <strong>Sadhaka</strong> (heart) — governs memory and mental functions. <strong>Alochaka</strong> (eyes) — animates sight and inspires intuition. <strong>Bhrajaka</strong> (skin) — governs colour and glow of skin.</p>
+<h4>The Five Waters of Kapha</h4>
+<p><strong>Kledaka</strong> (stomach) — aids digestion. <strong>Avalambaka</strong> (heart) — lubricating plasma, makes limbs limber. <strong>Bodhaka</strong> (tongue) — gives perception of taste. <strong>Tarpaka</strong> (head) — calms sense organs, vitalises memory. <strong>Sleshaka</strong> (joints) — lubricates joints with unctuous protective gel.</p>`},
+{ico:'🧬',t:'Prakriti — Your Constitutional Type',s:'Chapter 3 — The Body Types',b:`
+<p><strong>Prakriti</strong> is your unique constitutional makeup — the specific ratio of Vata, Pitta, and Kapha determined at conception and fixed throughout your life. Think of it as your physiological and psychological fingerprint.</p>
+<p>The <strong>seven classic body types</strong> in Āyurveda are: Vata, Pitta, Kapha, Sama (all three in equal balance — extremely rare), Vata-Pitta, Vata-Kapha, and Pitta-Kapha. Maya Tiwari adds three additional dual types (Pitta-Vata, Kapha-Pitta, Kapha-Vata), making ten total. <strong>Dual types are by far the most common.</strong></p>
+<p><strong>Prakriti</strong> (your inborn constitution) is different from <strong>vikriti</strong> (your current state of balance or imbalance). Vikriti can shift with seasons, stress, diet, and life events. Āyurvedic healing involves restoring vikriti back to prakriti — returning to your natural constitutional balance.</p>
+<p>Maya Tiwari instructs: <em>"Keep in mind that your evaluation will be coloured by the features of your present lifestyle. Six months after making the necessary changes in your activities and diet, assess yourself again. The results of your second assessment will be more in keeping with your true body type."</em></p>
+<h4>How to Use the Body-Type Quiz Chart</h4>
+<p>Move vertically down each of the seven columns (Skin, Hair, Eyes, Body Frame, Nails, Emotional Temperament, Under Stress) circling the attributes that most closely reflect you. Then count your total Vata, Pitta, and Kapha attributes. The highest total indicates your dominant dosha. If your totals are, for example, Vata 18, Pitta 14, Kapha 6, then your body type is Vata-Pitta.</p>`},
+{ico:'🔥',t:'Agni — The Digestive Fire',s:'Chapter 8 — Food Sadhanas',b:`
+<p><strong>Agni</strong> (digestive fire) is the metabolic intelligence that transforms food into nourishment. In Āyurveda, the state of your agni is the primary measure of your health. Maya Tiwari writes: <em>"Without good agni, no healing can take place."</em></p>
+<p>There are four states of agni:</p>
+<ul>
+<li><strong>Sama agni</strong> (balanced fire) — good appetite, comfortable digestion, regular elimination. Sign of health.</li>
+<li><strong>Vishama agni</strong> (irregular fire) — the classic Vata pattern: erratic appetite, alternating constipation and diarrhea, gas and bloating.</li>
+<li><strong>Tikshna agni</strong> (sharp fire) — the Pitta pattern: intense hunger, acid reflux, loose stools.</li>
+<li><strong>Manda agni</strong> (slow fire) — the Kapha pattern: low appetite, slow digestion, mucus, and weight gain.</li>
+</ul>
+<p>Every food recommendation, meal timing, and spice choice in Āyurveda is designed with agni in mind. Eating at regular times, using digestive spices, avoiding eating when stressed, and choosing foods appropriate to your dosha all strengthen agni.</p>
+<h4>Ama — The Toxic Residue</h4>
+<p>When circulatory channels are blocked, bodily substances accumulate and tissue metabolism is adversely affected. This stagnant substance is known as <strong>ama</strong>. An early sign of ama is a sticky coating on the tongue: Kapha types show thick whitish coating, Pitta types show sourish yellowish coating, Vata types show bitter grayish coating. When these early symptoms are noticed, they may be removed by fasting and a thorough cleansing of the bodily systems.</p>`},
+{ico:'🌊',t:'The Six Tastes',s:'Chapter 5 — The Nature and Tastes of Each Dosha',b:`
+<p>Āyurveda recognises <strong>six fundamental tastes</strong> (rasas), each made of specific elemental combinations. Each taste either pacifies or aggravates each dosha.</p>
+<ul>
+<li><strong>Sweet (Madhura)</strong> — Earth + Water. Nourishing, building, calming. Pacifies Vata and Pitta; increases Kapha. Examples: most grains, sweet fruits, milk, ghee.</li>
+<li><strong>Sour (Amla)</strong> — Fire + Earth. Stimulating, warming, acidic. Pacifies Vata; increases Pitta and Kapha. Examples: lemons, vinegar, fermented foods, hard cheese.</li>
+<li><strong>Salty (Lavana)</strong> — Fire + Water. Grounding, hydrating. Pacifies Vata; increases Pitta and Kapha. Examples: sea salt, seaweed, soy sauce.</li>
+<li><strong>Pungent (Katu)</strong> — Fire + Air. Heating, stimulating, drying. Pacifies Kapha; increases Vata and Pitta. Examples: ginger, chilli, garlic, mustard, black pepper.</li>
+<li><strong>Bitter (Tikta)</strong> — Air + Space. Cooling, detoxifying, drying. Pacifies Pitta and Kapha; increases Vata. Examples: dark greens, turmeric, fenugreek.</li>
+<li><strong>Astringent (Kashaya)</strong> — Air + Earth. Drying, tightening, cooling. Pacifies Pitta and Kapha; increases Vata. Examples: legumes, pomegranate, cauliflower, dried fruits.</li>
+</ul>
+<p>Each body type is nurtured by the three tastes that are NOT of its own nature:</p>
+<ul>
+<li><strong>Vata</strong> is nurtured by sweet, salty, and sour tastes (warm, moist, heavy, smooth).</li>
+<li><strong>Pitta</strong> is nurtured by sweet, bitter, and astringent tastes (cool, calming, substantial, aromatic).</li>
+<li><strong>Kapha</strong> is nurtured by pungent, bitter, and astringent tastes (dry, warm/stimulating, light, uncloying).</li>
+</ul>`},
+{ico:'🍂',t:'Eating with the Seasons',s:'Chapter 7 — Cycles of Nature',b:`
+<p>Āyurveda teaches that we cannot separate ourselves from the rhythms of the natural world. Each season carries a dominant doshic energy, and our bodies naturally shift in response.</p>
+<ul>
+<li><strong>Rainy season (mid-July to mid-September) and Autumn (mid-September to mid-November)</strong> — Vata seasons. Vata is increased. Prepare: grounding, warming, oiling, consistent routine.</li>
+<li><strong>Winter (mid-November to mid-March)</strong> — Kapha seasons. Kapha is increased. Prepare: stimulating, dry, light, vigorous movement.</li>
+<li><strong>Spring/Summer (mid-March to mid-July)</strong> — Pitta seasons. Pitta is increased. Prepare: cooling, calming, moderate, avoiding heat.</li>
+</ul>
+<p><em>"All diseases begin at the junctions of the seasons"</em> — Charaka. The fortnights at the seasonal transitions are the most vulnerable periods for all doshas. Be especially alert during these transition weeks.</p>
+<h4>Seasonal Grain Guidelines (from book)</h4>
+<p><strong>All seasons:</strong> Basmati rice (brown and white), grain flours. <strong>Winter:</strong> Amaranth, hulled barley, basmati rice, buckwheat, millet, quinoa, rye, short-grain brown rice, wheat berries, whole oats. <strong>Spring:</strong> Barley (hulled and pearl), basmati rice, bulgur, cracked oats/rye/wheat, grain flours. <strong>Summer:</strong> Couscous, cracked wheat, grain flours, long-grain brown rice, millet, noodles and pastas, pearl barley.</p>
+<h4>Average Daily Food Proportions (for All Types)</h4>
+<p>Grains: 1 cup cooked (18%) · Beans: ½ cup cooked (9%) · Vegetables: 3 cups (40%) · Fruits: 2 cups (25%) · Desserts: ¼ cup (8%)</p>`},
+{ico:'☀️',t:'Dinacharya — The Daily Rhythm',s:'Chapters 4 & 7',b:`
+<p><strong>Dinacharya</strong> (dina = day, charya = following) is the Āyurvedic daily routine. Maya Tiwari writes that routine is genuinely therapeutic — it is medicine, not merely lifestyle preference.</p>
+<h4>Doshic Time Periods (from the book)</h4>
+<ul>
+<li><strong>Vata time: 2–6 a.m. and 2–6 p.m.</strong> — Mobile, kinetic, nervous energy.</li>
+<li><strong>Kapha time: 6–10 a.m. and 6–10 p.m.</strong> — Heavy, stable, grounding energy.</li>
+<li><strong>Pitta time: 10 a.m.–2 p.m. and 10 p.m.–2 a.m.</strong> — Sharp, transformative, digestive energy.</li>
+</ul>
+<h4>Optimal Meal Times Per Dosha (from the book)</h4>
+<ul>
+<li><strong>Vata:</strong> Breakfast 7 a.m. · Lunch 12 noon · Snack 4 p.m. · Dinner 6 p.m. · Bedtime 10 p.m.</li>
+<li><strong>Pitta:</strong> Breakfast 7 a.m. · Lunch 12 noon · Snack 3 p.m. · Dinner 6 p.m.</li>
+<li><strong>Kapha:</strong> Breakfast 8–9 a.m. · Lunch 1 p.m. · Snack 3 p.m. · Dinner 6 p.m.</li>
+</ul>
+<h4>Abhyanga — Daily Oil Self-Massage</h4>
+<p>The daily oil massage is one of the most powerful preventive health practices in Āyurveda. It nourishes the nervous system, pacifies anxiety, prevents premature ageing, and promotes deep sleep. Best oils: <strong>Vata</strong> = sesame (warm); <strong>Pitta</strong> = coconut or sunflower (room temperature); <strong>Kapha</strong> = mustard oil with vigorous dry-brush scrub first.</p>`},
+{ico:'🧘',t:'Food Sadhanas — Cooking as Spiritual Practice',s:'Chapter 8 — Food Sadhanas',b:`
+<p><strong>Sadhana</strong> means daily spiritual practice — the deliberate cultivation of inner stillness and connection to the deeper self. Chapter 8 of the book is devoted to the sadhanas of food preparation.</p>
+<p>Maya Tiwari writes: <em>"The art of cooking gives us endless practice to refine the food body. This sadhana does not exclude the millions of other wholesome activities; rather it is the hub around which everything falls into balance."</em></p>
+<h4>Guidelines for Grace in Receiving Sustenance</h4>
+<ul>
+<li>Never eat while upset. Sweet foods turn sour in the digestive tract when emotions during the meal are negative.</li>
+<li>Maintain a consistent mealtime schedule — meals at the same time each day.</li>
+<li>Allow a few hours between meals and bedtime.</li>
+<li>Take a gentle walk after meals to soothe digestion.</li>
+<li>Fill the stomach ⅓ solid food, ⅓ liquid, ⅓ empty to allow space for proper digestion.</li>
+<li>Do not stand up, lie down, or watch television while eating.</li>
+<li>Chew food to a pulp — the first step of digestion.</li>
+</ul>
+<h4>Stages for Introducing Proper Foods</h4>
+<p><strong>First 6 months:</strong> 10 Major / 8 Minor / 3 Regressive meals per week. <strong>Second 6 months:</strong> 12 Major / 8 Minor / 1 Regressive. <strong>After 1 year:</strong> 17 Major / 4 Minor / None Regressive (or very rarely).</p>
+<h4>Foods to Never Combine (from the book)</h4>
+<ul>
+<li>Dairy products and salts or salted foods</li>
+<li>Dairy products and animal foods (especially fish)</li>
+<li>Fruits and any other foods</li>
+<li>Hot and cold foods</li>
+<li>Ghee and honey in equal quantity</li>
+<li>Never take honey with warm foods or liquids</li>
+</ul>`},
+{ico:'🍃',t:'Nurturing Brews & Beverages',s:'Part 3 — Universal Recipes',b:`
+<p>The book includes a complete chapter on Nurturing Brews and Beverages — both the food chart specifications and actual recipes for each body type. These are drawn from both the food charts (Chapter 6) and the recipes chapter.</p>
+<h4>Key Brews by Dosha (from the book)</h4>
+<p><strong>Warm Saffron Milk</strong> (V, VP, VK, P, PV, PK): ½ cup certified raw milk, ½ cup water, 9 strands saffron, pinch turmeric. Warm milk and water. Add saffron and turmeric. Drink warm.</p>
+<p><strong>Warm Almond and Nutmeg Brew</strong> (V, VP, VK): ½ cup almond milk, ½ cup water, pinch of nutmeg, drops of rose water. Warm milk and water. Sprinkle in nutmeg and add rose water. Drink warm.</p>
+<p><strong>Morning Booster</strong> (All types): 1 cup soy milk, 1 cup water, 1 tbs grain beverage (such as Pero, Roma), ½ tsp cardamom powder, pinch turmeric, pinch black pepper. Heat milk and water. Add grain beverage and spices. Allow to come to a frothy boil. Serve hot.</p>
+<p><strong>Cardamom, Coriander, Fennel Tea</strong> (All types): ½ tsp each of cardamom, coriander, and fennel seeds, 2 cups boiling water. Place seeds in warmed pot, cover with boiling water. Steep 5 minutes, strain, add maple syrup if desired. Excellent for balancing Pitta and as a thirst quencher after physical exertion.</p>
+<p><strong>Ginger, Cinnamon, Clove Tea</strong> (K, KV, KP — best for late winter/early spring): ½ tsp ginger powder, 4" piece cinnamon, ½ tsp cloves, 2 cups boiling water. Steep 5 minutes. Add honey and serve. Relieves phlegm and mucus, tones intestines, stimulates digestion — tailor-made for Kapha types.</p>
+<p><strong>Warm Goat's Milk with Cardamom</strong> (P, PK, K, KV, KP): ½ cup goat\'s milk, 2 cups water, ½ tsp cardamom powder, few strands saffron. Combine milk and water, bring to boil. Add cardamom and saffron, simmer for a few minutes.</p>`},
+{ico:'⚕️',t:'Āyurveda & Medical Care',s:'Introduction — Important Disclaimer',b:`
+<p>Āyurveda is a profound and complete system of preventive health and natural wellness. However, <strong>this app is for education and lifestyle guidance only</strong> — it is not a substitute for qualified medical care.</p>
+<p>Maya Tiwari herself states in the book: <em>"This book is intended as an informational guide. The remedies, approaches, and techniques described herein are meant to supplement, and not to be a substitute for, professional medical care or treatment. They should not be used to treat a serious ailment without prior consultation with a qualified healthcare professional."</em></p>
+<p>Āyurvedic principles of diet, routine, and seasonal living can complement and support medical treatment. Many people use Āyurvedic practices alongside conventional medical care to support recovery, manage chronic conditions, and optimise overall wellbeing.</p>
+<p>If you are in the moderate to advanced stages of a disease, the book specifically recommends consulting with an Āyurvedic physician. If you have a medical condition, please consult a qualified healthcare professional first.</p>`}
+];
+
+// STATE
+// ============================================================
+let dosha = null; // 'vata' | 'pitta' | 'kapha'
+let qAnswers = [];
+let qIdx = 0;
+let sCounts = {};
+let chatHistory = [];
+
+// ============================================================
+// QUIZ ENGINE
+// ============================================================
+function startQuiz(){
+  qAnswers = [];
+  qIdx = 0;
+  sCounts = {vata:0,pitta:0,kapha:0};
+  document.getElementById('qi').style.display='none';
+  document.getElementById('qr').style.display='block';
+  renderQ();
+}
+
+function renderQ(){
+  const q = QUIZ[qIdx];
+  document.getElementById('qnum').textContent = qIdx+1;
+  document.getElementById('qcatlbl').textContent = q.cat;
+  document.getElementById('qtxt').textContent = q.q;
+  document.getElementById('qctx').textContent = q.ctx;
+  // dots
+  let dd = '';
+  for(let i=0;i<QUIZ.length;i++){
+    const cl = i<qIdx?'dn':i===qIdx?'ac':'';
+    dd += `<span class="${cl}"></span>`;
+  }
+  document.getElementById('qdots').innerHTML = dd;
+  document.getElementById('qfill').style.width = ((qIdx/QUIZ.length)*100)+'%';
+  document.getElementById('qback').style.visibility = qIdx===0?'hidden':'visible';
+  document.getElementById('qnext').disabled = true;
+  // opts
+  let oh = '';
+  q.opts.forEach((o,i)=>{
+    const sel = qAnswers[qIdx]===i?'sel':'';
+    oh += `<button class="qo ${sel}" onclick="selectOpt(${i})">
+      <div class="qol"><span class="qbg ${o.b}">${o.l}</span></div>
+      <div style="flex:1">
+        <div class="qsh">${o.s}</div>
+        <div class="qdt">${o.d}</div>
+      </div>
+      <div class="qck"></div>
+    </button>`;
+  });
+  document.getElementById('qopts').innerHTML = oh;
+  if(qAnswers[qIdx]!==undefined) document.getElementById('qnext').disabled=false;
+}
+
+function selectOpt(i){
+  qAnswers[qIdx]=i;
+  document.getElementById('qnext').disabled=false;
+  document.querySelectorAll('.qo').forEach((el,ii)=>el.classList.toggle('sel',ii===i));
+}
+
+function quizNext(){
+  if(qAnswers[qIdx]===undefined)return;
+  if(qIdx<QUIZ.length-1){qIdx++;renderQ();}
+  else showResult();
+}
+
+function quizBack(){
+  if(qIdx>0){qIdx--;renderQ();}
+}
+
+function showResult(){
+  const counts = {vata:0,pitta:0,kapha:0};
+  const cats = [];
+  qAnswers.forEach((ai,qi)=>{
+    const o = QUIZ[qi].opts[ai];
+    counts.vata+=o.v; counts.pitta+=o.p; counts.kapha+=o.k;
+    if(o.v>0) cats.push({c:'Vata',cat:QUIZ[qi].cat});
+    else if(o.p>0) cats.push({c:'Pitta',cat:QUIZ[qi].cat});
+    else cats.push({c:'Kapha',cat:QUIZ[qi].cat});
+  });
+  const tot = counts.vata+counts.pitta+counts.kapha||1;
+  const vp=Math.round(counts.vata/tot*100);
+  const pp=Math.round(counts.pitta/tot*100);
+  const kp=Math.round(counts.kapha/tot*100);
+  // determine dominant type
+  const sorted = Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  const dom = sorted[0][0];
+  const sec = sorted[1][0];
+  let typeName, typeLabel;
+  if(sorted[0][1]===sorted[1][1] && sorted[1][1]===sorted[2][1]){
+    typeName='Sama'; typeLabel='Tridosha (Balanced)'; dosha=dom;
+  } else if(sorted[0][1]===sorted[1][1]){
+    typeName=cap(dom)+'-'+cap(sec); typeLabel='Dual Dosha'; dosha=dom;
+  } else if(sorted[1][1]>0 && sorted[1][1]>=sorted[0][1]*0.6){
+    typeName=cap(dom)+'-'+cap(sec); typeLabel='Dual Dosha'; dosha=dom;
+  } else {
+    typeName=cap(dom); typeLabel='Single Dosha'; dosha=dom;
+  }
+  const d = D[dosha];
+  document.getElementById('qr').style.display='none';
+  document.getElementById('qres').style.display='block';
+  document.getElementById('rring').textContent=d.emoji;
+  document.getElementById('rnm').textContent=typeName;
+  document.getElementById('rtp').textContent=typeLabel;
+  document.getElementById('rsm').textContent=d.tagline;
+  setTimeout(()=>{
+    document.getElementById('rvb').style.width=vp+'%'; document.getElementById('rvp').textContent=vp+'%';
+    document.getElementById('rpb').style.width=pp+'%'; document.getElementById('rpp').textContent=pp+'%';
+    document.getElementById('rkb').style.width=kp+'%'; document.getElementById('rkp').textContent=kp+'%';
+  },200);
+  // category chips
+  let ch='';
+  cats.forEach(x=>{
+    const col=x.c==='Vata'?'#4E7FA0':x.c==='Pitta'?'#C07818':'#4A8050';
+    ch+=`<span style="background:${col}20;color:${col};border:1px solid ${col}40;border-radius:20px;padding:.25rem .7rem;font-size:.74rem">${x.cat}: ${x.c}</span>`;
+  });
+  document.getElementById('rchps').innerHTML=ch;
+  document.getElementById('rnote').innerHTML=`<strong>What does this mean?</strong> Your dominant dosha is ${cap(dosha)}. The recommendations in your app are tailored specifically to this constitution — foods, routines, seasonal practices, and meal plans are all ${cap(dosha)}-specific.`;
+  localStorage.setItem('ayur_dosha', dosha);
+  localStorage.setItem('ayur_type', typeName);
+}
+
+function launchApp(){
+  if(!dosha){dosha=localStorage.getItem('ayur_dosha')||'vata';}
+  document.getElementById('splash').style.display='none';
+  document.getElementById('theme-btn').style.display='flex';
+  document.getElementById('app').style.display='block';
+  const d=D[dosha];
+  document.getElementById('tbem').textContent=d.emoji;
+  document.getElementById('tbnm').textContent=d.name;
+  buildHome(); buildProfile(); buildFoods(); buildRoutine(); buildMeals(); buildLearn(); buildChat();
+  showPage('home');
+}
+
+function retakeQuiz(){
+  dosha=null;
+  document.getElementById('app').style.display='none';
+  document.getElementById('splash').style.display='flex';
+  document.getElementById('theme-btn').style.display='none';
+  document.getElementById('qres').style.display='none';
+  document.getElementById('qr').style.display='none';
+  document.getElementById('qi').style.display='block';
+}
+
+function cap(s){return s?s[0].toUpperCase()+s.slice(1):'';}
+
+// ============================================================
+// NAVIGATION
+// ============================================================
+function showPage(id){
+  document.querySelectorAll('.pg').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nt').forEach(t=>t.classList.remove('active'));
+  document.getElementById('pg-'+id).classList.add('active');
+  const tabs=['home','profile','foods','routine','meals','learn','chat'];
+  const idx=tabs.indexOf(id);
+  document.querySelectorAll('.nt')[idx]?.classList.add('active');
+  window.scrollTo(0,0);
+}
+
+// ============================================================
+// HOME PAGE
+// ============================================================
+function buildHome(){
+  const d=D[dosha];
+  const bg=dosha==='vata'?'linear-gradient(135deg,#1A3A5A,#2A5A7A)':dosha==='pitta'?'linear-gradient(135deg,#7A3A00,#B86820)':'linear-gradient(135deg,#1A4A28,#3A7050)';
+  document.getElementById('hbanner').style.background=bg;
+  document.getElementById('hbanner').innerHTML=`
+    <div class="hbtag">Your Constitution</div>
+    <div class="hbn">${d.emoji} ${d.name}</div>
+    <div class="hbd">${d.summary}</div>
+    <div class="hbch">${['Elements: '+d.elements.match(/primary element is <strong>(.*?)<\/strong>/)?.[1]||'',d.pressure_cells[0].v,'Season: '+Object.keys(d.seasons)[0]].map(x=>`<span>${x||''}</span>`).join('')}</div>`;
+  // Build checklist
+  const type = localStorage.getItem('ayur_type')||cap(dosha);
+  document.getElementById('hbanner').innerHTML=`
+    <div class="hbtag">Your Constitution · ${type}</div>
+    <div class="hbn">${d.emoji} ${cap(dosha)}</div>
+    <div class="hbd">${d.summary}</div>
+    <div class="hbch">${d.pressure_cells.slice(0,2).map(x=>`<span>${x.l}: ${x.v}</span>`).join('')}</div>`;
+  buildChecklist();
+}
+
+function buildChecklist(){
+  const d=D[dosha];
+  const tasks=[
+    {m:'Morning practice',dt:'Tongue scraping, oil pulling, warm tea',id:'t1'},
+    {m:'Abhyanga — daily oil massage',dt:`Warm ${d.name==='Vata'?'sesame':d.name==='Pitta'?'coconut':'mustard'} oil, 10–20 minutes`,id:'t2'},
+    {m:'First meal at proper time',dt:d.routine.find(r=>r.n.includes('breakfast')||r.n.includes('Breakfast'))?.t||d.meals.Spring[0].tm,id:'t3'},
+    {m:'Main meal — sit down, eat slowly',dt:'Lunch at '+d.pressure_cells[0].v.split('·')[0].trim(),id:'t4'},
+    {m:'Gentle walk after meals',dt:'Even 5–10 minutes aids digestion',id:'t5'},
+    {m:'Evening brew',dt:d.meals.Autumn[4].ti,id:'t6'},
+    {m:'Evening wind-down ritual',dt:'No screens after 8 p.m. — calm activities only',id:'t7'},
+    {m:'Bedtime routine',dt:'Consistent bedtime — '+d.routine[d.routine.length-1].t,id:'t8'}
+  ];
+  const today=new Date().toDateString();
+  const saved=JSON.parse(localStorage.getItem('ayur_chk_'+today)||'{}');
+  let done=Object.values(saved).filter(Boolean).length;
+  let html='';
+  tasks.forEach(t=>{
+    const isDone=saved[t.id]||false;
+    html+=`<div class="ck ${isDone?'dn':''}" onclick="toggleChk('${t.id}',this)">
+      <div class="ckb"></div>
+      <div><div class="ckm">${t.m}</div><div class="ckd">${t.dt}</div></div>
+    </div>`;
+  });
+  document.getElementById('cklist').innerHTML=html;
+  updateScore(done, tasks.length);
+}
+
+function toggleChk(id,el){
+  el.classList.toggle('dn');
+  const today=new Date().toDateString();
+  const saved=JSON.parse(localStorage.getItem('ayur_chk_'+today)||'{}');
+  saved[id]=el.classList.contains('dn');
+  localStorage.setItem('ayur_chk_'+today, JSON.stringify(saved));
+  const done=Object.values(saved).filter(Boolean).length;
+  updateScore(done,8);
+}
+
+function updateScore(done,total){
+  const pct=Math.round(done/total*100);
+  document.getElementById('sring').style.setProperty('--p', pct+'%');
+  document.getElementById('srnum').textContent=done+'/'+total;
+}
+
+// ============================================================
+// PROFILE PAGE
+// ============================================================
+function buildProfile(){
+  const d=D[dosha];
+  const bg=dosha==='vata'?'linear-gradient(135deg,#1A3A5A,#2A5A7A)':dosha==='pitta'?'linear-gradient(135deg,#7A3A00,#B86820)':'linear-gradient(135deg,#1A4A28,#3A7050)';
+  const hero=document.getElementById('dhero');
+  hero.style.background=bg;
+  hero.setAttribute('data-s', d.sym);
+  hero.innerHTML=`
+    <div class="dhe">Your Prakriti — Constitutional Type</div>
+    <div class="dhn">${d.emoji} ${d.name}</div>
+    <div class="dhel">${d.elements.match(/primary element is <strong>(.*?)<\/strong>/)?.[1]||'Elements: Air, Space, Fire, Water, Earth'} &nbsp;·&nbsp; ${d.elements.match(/governs the <strong>(.*?)<\/strong>/)?.[1]?.split(',')[0]||'Primary organs'}</div>
+    <div class="dhtg">${d.tagline}</div>
+    <div class="dhsc">
+      ${d.pressure_cells.map(c=>`<div>${c.l}<strong>${c.v}</strong></div>`).join('')}
+    </div>`;
+  document.getElementById('d-elements').innerHTML=d.elements;
+  let traits='';
+  d.traits.forEach(t=>{
+    traits+=`<div class="tr"><div class="trl">${t.l}</div><div class="trv">${t.v}</div></div>`;
+  });
+  document.getElementById('d-traits').innerHTML=traits;
+  document.getElementById('d-pressure').innerHTML=d.pressure;
+  document.getElementById('d-nurture').innerHTML=d.nurture;
+  document.getElementById('d-psych').innerHTML=d.psych;
+  document.getElementById('d-activities').innerHTML=d.activities;
+  let imb=`<ul>`;
+  d.imbalances.forEach(i=>{ imb+=`<li>${i}</li>`;});
+  imb+='</ul>';
+  document.getElementById('d-imbalance').innerHTML=imb;
+}
+
+// ============================================================
+// FOOD GUIDE PAGE
+// ============================================================
+function buildFoods(){
+  const d=D[dosha];
+  document.getElementById('food-howto').innerHTML=d.food_howto;
+  let html='';
+  const catOrder=['Vegetables','Fruits','Grains (All Year)','Processed Grains (All Year)','Legumes, Beans & Soybean Derivatives','Nuts & Seeds','Dairy','Oils & Fats','Sweeteners','Herbs, Spices & Flavourings','Condiments','Seaweeds','Brews & Beverages','Teas'];
+  catOrder.forEach(cat=>{
+    if(!d.foods[cat]) return;
+    const f=d.foods[cat];
+    const hasMaj=f.maj.length>0, hasMin=f.min.length>0, hasReg=f.reg.length>0;
+    html+=`<div class="fsh"><span>📂</span> ${cat}</div>`;
+    if(f.note) html+=`<div class="fnote">${f.note}</div>`;
+    if(hasMaj){ html+=`<div class="fg"><div class="fgl fgm">✅ Major (everyday foods)</div><div class="ftags">${f.maj.map(x=>`<span class="ft m">${x}</span>`).join('')}</div></div>`; }
+    if(hasMin){ html+=`<div class="fg"><div class="fgl fgn">⚠️ Minor (occasional use)</div><div class="ftags">${f.min.map(x=>`<span class="ft n">${x}</span>`).join('')}</div></div>`; }
+    if(hasReg){ html+=`<div class="fg"><div class="fgl fgr">🚫 Regressive (avoid)</div><div class="ftags">${f.reg.map(x=>`<span class="ft r">${x}</span>`).join('')}</div></div>`; }
+    if(!hasMaj && !hasMin && !hasReg){ html+=`<div class="fnote">No specific foods listed for this category. Use general dosha principles.</div>`; }
+  });
+  document.getElementById('food-content').innerHTML=html;
+}
+
+// ============================================================
+// ROUTINE PAGE
+// ============================================================
+function buildRoutine(){
+  const d=D[dosha];
+  let pHTML=`<p>${d.routine_why}</p><p style="margin-top:.65rem">${d.routine_pressure}</p><div class="igrd" style="margin-top:1rem">`;
+  d.pressure_cells.forEach(c=>{ pHTML+=`<div class="ic"><div class="icl">${c.l}</div><div class="icv">${c.v}</div></div>`; });
+  pHTML+='</div>';
+  document.getElementById('r-pressure').innerHTML=pHTML;
+  let tl='';
+  d.routine.forEach(r=>{
+    tl+=`<div class="tli ${r.pk?'pk':''}">
+      ${r.pk?'<div class="pktag">Pressure Window</div>':''}
+      <div class="tlt">${r.t}</div>
+      <div class="tln">${r.n}</div>
+      <div class="tld">${r.d}</div>
+    </div>`;
+  });
+  document.getElementById('r-timeline').innerHTML=tl;
+  document.getElementById('r-exercise').innerHTML=d.exercise;
+  document.getElementById('r-oil').innerHTML=d.oil;
+}
+
+// ============================================================
+// MEALS PAGE
+// ============================================================
+function buildMeals(){
+  const d=D[dosha];
+  const seasons=['Spring','Summer','Autumn','Winter'];
+  let tabs='';
+  seasons.forEach((s,i)=>{
+    const emos=['🌱','☀️','🍂','❄️'];
+    tabs+=`<div class="stab ${i===0?'active':''}" onclick="showSeason('${s}',this)">${emos[i]} ${s}</div>`;
+  });
+  document.getElementById('s-tabs').innerHTML=tabs;
+  buildSeasonMeals(d,'Spring');
+}
+
+function showSeason(s,el){
+  document.querySelectorAll('.stab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  buildSeasonMeals(D[dosha],s);
+}
+
+function buildSeasonMeals(d,s){
+  const meals=d.meals[s];
+  const note=d.seasons[s];
+  let html=`<div class="co gn" style="margin-bottom:1rem"><div class="coi">🌿</div><div><div class="cot">${s} — Seasonal Guidance</div><div class="cob">${note}</div></div></div>`;
+  meals.forEach(m=>{
+    html+=`<div class="mc">
+      <div class="mh"><span style="font-size:1.2rem">${m.ico}</span><span class="mt">${m.tm}</span></div>
+      <div class="mb">
+        <div class="mti">${m.ti}</div>
+        <div class="mit">${m.it}</div>
+        ${m.nt?`<div class="mn">${m.nt}</div>`:''}
+      </div>
+    </div>`;
+  });
+  document.getElementById('meal-content').innerHTML=html;
+}
+
+// ============================================================
+// LEARN PAGE
+// ============================================================
+function buildLearn(){
+  let html='';
+  LEARN.forEach((item,i)=>{
+    html+=`<div class="ac">
+      <div class="ach" onclick="toggleAc(this)">
+        <span class="aci">${item.ico}</span>
+        <div class="act">${item.t}<div class="acs">${item.s}</div></div>
+        <span class="aca">›</span>
+      </div>
+      <div class="acb">${item.b}</div>
+    </div>`;
+  });
+  document.getElementById('learn-content').innerHTML=html;
+}
+
+function toggleAc(el){
+  const arr=el.querySelector('.aca');
+  const body=el.nextElementSibling;
+  const isOpen=body.classList.contains('open');
+  // close all
+  document.querySelectorAll('.acb.open').forEach(b=>b.classList.remove('open'));
+  document.querySelectorAll('.aca.open').forEach(a=>a.classList.remove('open'));
+  if(!isOpen){body.classList.add('open');arr.classList.add('open');}
+}
+
+// ============================================================
+// CHAT PAGE
+// ============================================================
+function buildChat(){
+  const d=D[dosha];
+  const prompts=d.prompts;
+  let ph='';
+  prompts.forEach(p=>{ ph+=`<button class="cp" onclick="cprompt('${p}')">${p}</button>`; });
+  document.getElementById('chatprompts').innerHTML=ph;
+  const welcome=`Namaste, ${d.emoji} ${cap(dosha)} type! I am your Vaidya — your Āyurvedic guide drawn from Maya Tiwari\'s "Āyurveda: A Life of Balance." I know your full constitution, seasonal practices, food charts, and daily routine from the book. What would you like to explore today?`;
+  document.getElementById('chatwelcome').textContent=welcome;
+  chatHistory=[{role:'assistant',content:welcome}];
+  // load saved API key
+  const savedKey = localStorage.getItem('ayur_api_key')||'';
+  if(savedKey){ userApiKey=savedKey; const ki=document.getElementById('apikey-in'); if(ki) ki.value=savedKey; }
+}
+
+function cprompt(p){
+  document.getElementById('chatin').value=p;
+  sendChat();
+}
+
+
+
+// ============================================================
+// CHAT — Smart local knowledge engine (no API key needed)
+// ============================================================
+
+let userApiKey = localStorage.getItem('ayur_api_key') || '';
+
+function setApiKey(key) {
+  userApiKey = key.trim();
+  localStorage.setItem('ayur_api_key', userApiKey);
+}
+
+function para(text) { return '<p>' + text + '</p>'; }
+function bold(text) { return '<strong>' + text + '</strong>'; }
+function action(text) { return '<p>' + bold('Today\'s action:') + ' ' + text + '</p>'; }
+
+function localAnswer(msg, doshaKey) {
+  var d = D[doshaKey];
+  var q = msg.toLowerCase();
+  var name = cap(doshaKey);
+  var reply = '';
+
+  if (q.match(/sleep|insomnia|wake|night|bed/)) {
+    var sleepTrait = '';
+    for (var i = 0; i < d.traits.length; i++) {
+      if (d.traits[i].l === 'Sleep') { sleepTrait = d.traits[i].v.replace(/<[^>]*>/g, ''); break; }
+    }
+    reply += para('For ' + name + ' types, the book recommends ' + sleepTrait + '.');
+    reply += para(d.routine_pressure.replace(/<[^>]*>/g, ''));
+    var bedItem = null;
+    for (var i = 0; i < d.routine.length; i++) {
+      if (d.routine[i].n.toLowerCase().indexOf('bed') >= 0) { bedItem = d.routine[i]; break; }
+    }
+    if (bedItem) reply += para('Maya Tiwari says: "' + bedItem.d + '"');
+    reply += action('Set a firm ' + d.routine[d.routine.length - 1].t + ' bedtime tonight and keep it for 7 days. This single practice has the greatest impact on ' + name + ' sleep quality.');
+
+  } else if (q.match(/food|eat|diet|meal|cook|avoid|major|minor|regressive/)) {
+    var vegMaj = (d.foods['Vegetables'] && d.foods['Vegetables'].maj) ? d.foods['Vegetables'].maj.slice(0, 5).join(', ') : '';
+    var vegReg = (d.foods['Vegetables'] && d.foods['Vegetables'].reg) ? d.foods['Vegetables'].reg.slice(0, 4).join(', ') : '';
+    var oilMaj = (d.foods['Oils & Fats'] && d.foods['Oils & Fats'].maj && d.foods['Oils & Fats'].maj.length > 0) ? d.foods['Oils & Fats'].maj.slice(0, 3).join(', ') : ((d.foods['Oils & Fats'] && d.foods['Oils & Fats'].min) ? d.foods['Oils & Fats'].min.slice(0, 3).join(', ') : '');
+    reply += para(d.food_howto.replace(/<[^>]*>/g, ''));
+    reply += para('For ' + name + ', foods are divided into ' + bold('Major') + ' (everyday use), ' + bold('Minor') + ' (occasional), and ' + bold('Regressive') + ' (avoid). Major vegetables include: ' + vegMaj + '. Regressive vegetables to avoid: ' + vegReg + '.');
+    reply += para('Best cooking oils for ' + name + ': ' + oilMaj + '.');
+    reply += action('Open the Food Guide tab — all 13 food categories are listed specifically for your ' + name + ' constitution.');
+
+  } else if (q.match(/season|spring|summer|autumn|winter|weather/)) {
+    reply += para('Seasonal eating is central to Maya Tiwari\'s teaching. For ' + name + ', here is how each season affects you:');
+    var seasons = Object.keys(d.seasons);
+    for (var i = 0; i < seasons.length; i++) {
+      reply += para(bold(seasons[i] + ':') + ' ' + d.seasons[seasons[i]]);
+    }
+    reply += action('Check the Meal Plans tab — it has specific seasonal menus from the book for your ' + name + ' constitution.');
+
+  } else if (q.match(/anxi|stress|worry|fear|nervous|overwhelm/)) {
+    if (doshaKey === 'vata') {
+      reply += para('Anxiety is the signature Vata imbalance. Maya Tiwari writes that Vata is governed by the heart chakra (anahata) — the element of air — making it naturally prone to fear when out of balance.');
+      reply += para('The primary antidote is ' + bold('routine and warmth') + ': consistent wake and sleep times, warm cooked meals at fixed times, and daily sesame oil massage (abhyanga).');
+      reply += para('For immediate relief: warm almond milk with nutmeg before bed, retreat from harsh sounds during the 2-6 p.m. Vata window, and gentle warm baths.');
+      reply += action('Prepare one cup of warm saffron milk (half cup milk, half cup water, 9 strands saffron, pinch turmeric) before bed tonight.');
+    } else if (doshaKey === 'pitta') {
+      reply += para('For Pitta, stress typically manifests as irritability and the need to control rather than anxiety. The book describes the Pitta stress response as hot, arrogant, and acidic.');
+      reply += para('The primary antidote is ' + bold('cooling and surrender') + ': sweet, bitter, and astringent foods, cooling coconut oil massage, evening meditations, and visualisations of cool streams and green forests.');
+      reply += action('Brew one cup of cardamom, coriander, and fennel tea (half tsp each, steeped 5 minutes). This is the book\'s recommended cooling tea for Pitta.');
+    } else {
+      reply += para('For Kapha, stress tends toward withdrawal and heaviness rather than anxiety. The book describes Kapha under stress as oversleeping, overeating, and becoming stubborn.');
+      reply += para('The primary antidote is ' + bold('vigorous movement and stimulation') + ': exercise during the morning Kapha window (6-10 a.m.) is the most direct intervention.');
+      reply += action('Go for a brisk 20-minute walk right now — even if you do not feel like it. This is precisely when Kapha needs movement most.');
+    }
+
+  } else if (q.match(/oil|massage|abhyanga|skin/)) {
+    reply += para(d.oil.replace(/<[^>]*>/g, ''));
+    reply += para('The daily oil massage (abhyanga) is one of the most powerful preventive practices in Ayurveda. Maya Tiwari writes that it nourishes the nervous system, pacifies the mind, prevents premature ageing, and promotes deep sleep.');
+    reply += para(bold('Method:') + ' Warm the oil slightly. Begin at the extremities and work toward the heart. Use circular strokes on joints, long strokes on limbs. Allow oil to soak for 20-30 minutes before bathing.');
+    reply += action('Do your abhyanga tomorrow morning before your shower — even just 10 minutes on your arms and legs.');
+
+  } else if (q.match(/exercis|workout|movement|sport|yoga|walk|run|swim/)) {
+    reply += para(d.exercise.replace(/<[^>]*>/g, ''));
+    var exAction = '';
+    if (doshaKey === 'kapha') exAction = 'Schedule your morning exercise for tomorrow between 6 and 10 a.m. — this is the most important Kapha practice in the entire day.';
+    else if (doshaKey === 'pitta') exAction = 'Plan your exercise for the cool of the evening (after 5:30 p.m.) — never during the 10 a.m.-2 p.m. Pitta window.';
+    else exAction = 'Choose one gentle activity (yoga, a slow walk, or swimming) and do it today — aim for 50% of your capacity, not 100%.';
+    reply += action(exAction);
+
+  } else if (q.match(/digest|stomach|gut|acid|constipat|bloat|gas|bowel|agni/)) {
+    var spices = (d.foods['Herbs, Spices & Flavourings'] && d.foods['Herbs, Spices & Flavourings'].maj) ? d.foods['Herbs, Spices & Flavourings'].maj.slice(0, 6).join(', ') : '';
+    var agniType = doshaKey === 'vata' ? 'irregular fire (vishama agni): variable appetite, alternating constipation and gas.' : doshaKey === 'pitta' ? 'sharp fire (tikshna agni): intense hunger, acid reflux, heartburn, loose stools.' : 'slow fire (manda agni): low appetite, slow digestion, mucus, weight gain.';
+    reply += para('In Ayurveda, ' + bold('agni') + ' (digestive fire) is the foundation of health. Maya Tiwari writes: "Without good agni, no healing can take place."');
+    reply += para('For ' + name + ', the digestive pattern tends toward ' + agniType);
+    reply += para('Key digestive spices for ' + name + ': ' + spices + '. Eating at consistent times and never eating when upset are equally important.');
+    var digAction = doshaKey === 'vata' ? 'Eat your next meal at a fixed time, seated, warm and cooked, with cumin and coriander.' : doshaKey === 'pitta' ? 'Eat lunch today as your largest meal — between 12 and 1 p.m. when Pitta digestive fire is highest.' : 'Add half teaspoon fresh grated ginger and a pinch of black pepper to your next meal to stimulate Kapha digestion.';
+    reply += action(digAction);
+
+  } else if (q.match(/routine|daily|morning|evening|schedule|dinacharya|sadhana/)) {
+    reply += para('Maya Tiwari teaches that the daily routine (dinacharya) is medicine — not merely lifestyle. For ' + name + ', the key anchors are:');
+    for (var i = 0; i < Math.min(4, d.routine.length); i++) {
+      reply += para(bold(d.routine[i].t + ':') + ' ' + d.routine[i].n + ' — ' + d.routine[i].d);
+    }
+    reply += action('Write down your wake time, meal times, and bedtime for tomorrow — and hold them. Consistency is the single most powerful ' + name + ' practice.');
+
+  } else if (q.match(/weight|heavy|fat|thin|slim|overweight|underweight/)) {
+    if (doshaKey === 'kapha') {
+      reply += para('Weight management for Kapha is primarily about stimulation and movement, not calorie restriction. The book is clear: ' + bold('vigorous daily exercise is the primary intervention') + ' — no dietary change alone will be sufficient.');
+      reply += para('Foods to emphasise: barley, millet, rye, buckwheat, spiced legumes, most vegetables, stimulating spices at every meal. Honey (raw, never cooked) is the only sweetener that actively helps Kapha.');
+      reply += para('Foods to reduce: all dairy (except small amounts of ghee), nuts, sweet fruits, oils, white rice, wheat, and any sweet or heavy foods.');
+      reply += action('Begin tomorrow with vigorous exercise before eating — even 30 minutes of brisk walking. Then eat a very light breakfast or skip it.');
+    } else if (doshaKey === 'vata') {
+      reply += para('For Vata, the challenge is usually maintaining weight rather than losing it. Vata types lose weight easily and struggle to maintain healthy weight.');
+      reply += para('The solution is warm, oily, nourishing foods eaten at consistent times: ghee generously used, warm cooked grains, soaked and cooked nuts, warm dairy, and root vegetables.');
+      reply += action('Add one teaspoon of ghee to your next grain meal. Eat it seated, slowly, and at a consistent time.');
+    } else {
+      reply += para('For Pitta, weight tends to be moderate and manageable. Focus on regular mealtimes — especially lunch as the main meal — and cooling foods.');
+      reply += action('Make lunch your largest meal today — eaten slowly and seated between 12 and 1 p.m.');
+    }
+
+  } else if (q.match(/imbalanc|symptom|health|feeling unwell|sick|ill/)) {
+    reply += para('The book lists these as early warning signs that ' + name + ' is going out of balance:');
+    var ul = '<ul>';
+    for (var i = 0; i < d.imbalances.length; i++) { ul += '<li>' + d.imbalances[i] + '</li>'; }
+    ul += '</ul>';
+    reply += ul;
+    reply += para('When these appear, Maya Tiwari recommends returning to the foundational practices: consistent routine, appropriate seasonal foods, daily oil massage, and adequate rest.');
+    reply += action('Identify which of the above you are currently experiencing, then focus on the one practice you have been skipping most.');
+
+  } else {
+    reply += para('As a ' + name + ' type, your foundational Ayurvedic practices are drawn from Maya Tiwari\'s teaching:');
+    reply += para(bold('Daily routine:') + ' ' + d.routine_why.replace(/<[^>]*>/g, '').slice(0, 180) + '...');
+    reply += para(bold('Key pressure window:') + ' ' + d.pressure_cells[0].l + ': ' + d.pressure_cells[0].v);
+    reply += para(bold('Season to watch:') + ' ' + d.pressure_cells[1].v);
+    reply += para('For more specific guidance, try asking about: food, sleep, anxiety, exercise, digestion, oil massage, daily routine, seasonal guidance, or imbalances.');
+    reply += action('Spend 5 minutes reading your profile in the My Dosha tab — it contains everything Maya Tiwari says about your specific constitution.');
+  }
+
+  return reply;
+}
+
+async function sendChat() {
+  var inp = document.getElementById('chatin');
+  var msg = inp.value.trim();
+  if (!msg) return;
+  inp.value = '';
+  var msgsEl = document.getElementById('chatmsgs');
+
+  msgsEl.innerHTML += '<div class="msg u"><div class="msg-av">👤</div><div class="mb2">' + msg + '</div></div>';
+  msgsEl.innerHTML += '<div class="msg a" id="typing"><div class="msg-av" style="background:linear-gradient(135deg,#C07818,#7A4F2E)">🪷</div><div class="mb2"><div class="tyb"><span></span><span></span><span></span></div></div></div>';
+  msgsEl.scrollTop = msgsEl.scrollHeight;
+  chatHistory.push({role: 'user', content: msg});
+
+  var d = D[dosha];
+
+  if (userApiKey) {
+    var sys = 'You are Vaidya — an expert Ayurvedic guide drawing exclusively from Maya Tiwari\'s book Ayurveda: A Life of Balance. The user\'s constitution is: ' + cap(dosha) + ' (prakriti). ' + d.summary + ' Pressure windows: ' + d.pressure_cells[0].v + '. Answer only from this book. Keep responses to 2-4 paragraphs. Always relate to the ' + cap(dosha) + ' constitution. End each response with one practical action they can take today. Never diagnose or recommend medical treatment.';
+    try {
+      var resp = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-api-key': userApiKey,
+          'anthropic-version': '2023-06-01',
+          'anthropic-dangerous-direct-browser-access': 'true'
+        },
+        body: JSON.stringify({
+          model: 'claude-haiku-4-5-20251001',
+          max_tokens: 600,
+          system: sys,
+          messages: chatHistory.slice(-6)
+        })
+      });
+      var data = await resp.json();
+      if (data.content && data.content[0]) {
+        var reply = data.content.map(function(c) { return c.text || ''; }).join('');
+        document.getElementById('typing') && document.getElementById('typing').remove();
+        msgsEl.innerHTML += '<div class="msg a"><div class="msg-av" style="background:linear-gradient(135deg,#C07818,#7A4F2E)">🪷</div><div class="mb2">' + reply.replace(/\n/g, '<br>') + '</div></div>';
+        msgsEl.scrollTop = msgsEl.scrollHeight;
+        chatHistory.push({role: 'assistant', content: reply});
+        return;
+      }
+    } catch(e) { /* fall through to local engine */ }
+  }
+
+  await new Promise(function(r) { setTimeout(r, 600); });
+  var reply = localAnswer(msg, dosha);
+  document.getElementById('typing') && document.getElementById('typing').remove();
+  msgsEl.innerHTML += '<div class="msg a"><div class="msg-av" style="background:linear-gradient(135deg,#C07818,#7A4F2E)">🪷</div><div class="mb2">' + reply + '</div></div>';
+  msgsEl.scrollTop = msgsEl.scrollHeight;
+  chatHistory.push({role: 'assistant', content: reply});
+}
+
+
+// ============================================================
+// INIT
+// ============================================================
+window.onload=function(){
+  const saved=localStorage.getItem('ayur_dosha');
+  if(saved && D[saved]){
+    dosha=saved;
+    launchApp();
+  }
+};
+
+// ============================================================
+// DARK / LIGHT MODE
+// ============================================================
+function toggleTheme() {
+  const isDark = document.body.classList.toggle('dark');
+  localStorage.setItem('ayur_theme', isDark ? 'dark' : 'light');
+  document.getElementById('theme-btn').textContent = isDark ? '☀️' : '🌙';
+}
+
+function initTheme() {
+  const saved = localStorage.getItem('ayur_theme');
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  if (saved === 'dark' || (!saved && prefersDark)) {
+    document.body.classList.add('dark');
+    const btn = document.getElementById('theme-btn');
+    if (btn) btn.textContent = '☀️';
+  }
+}
+initTheme();
+
+</script>
+</body>
+</html>
